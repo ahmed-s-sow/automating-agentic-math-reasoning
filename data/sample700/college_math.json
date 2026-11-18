@@ -1,0 +1,602 @@
+[
+  {
+    "idx": 390,
+    "question": "A bus traveling at a rate of $60 \\mathrm{mph}$ overtakes a car traveling at a rate of 45 mph. If the car had a $1 \\mathrm{~h}$ head start, how far from the starting point does the bus overtake the car?",
+    "reference_answer": "180",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 1202,
+    "question": "Solve the equation for $t$: $\\sin (t)=-\\frac{\\sqrt{2}}{2}$",
+    "reference_answer": "$\\sin (t)=-\\frac{\\sqrt{2}}{2}$ when $t=\\frac{5 \\pi}{4}+2 \\pi k$ or $t=\\frac{7 \\pi}{4}+2 \\pi k$ for any integer $k$.",
+    "data_topic": "college_math.precalculus"
+  },
+  {
+    "idx": 135,
+    "question": "Solve the equation: $180=12 x$",
+    "reference_answer": "15",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 2699,
+    "question": "Find the general solution: $(1-2 x) y^{\\prime \\prime}+2 y^{\\prime}+(2 x-3) y=\\left(1-4 x+4 x^{2}\\right) e^{x} ; \\quad y_{1}=e^{x}$",
+    "reference_answer": "$y=-\\frac{(2 x-1)^{2} e^{x}}{8}+c_{1} e^{x}+c_{2} x e^{-x}$",
+    "data_topic": "college_math.differential_equation"
+  },
+  {
+    "idx": 289,
+    "question": "Simplify: $\\frac{n-9}{9 n-81}$",
+    "reference_answer": "$\\frac{1}{9}$",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 1436,
+    "question": "Write the set using interval notation: $\\{x \\mid x \\neq 0, \\pm 4\\}$",
+    "reference_answer": "$(-\\infty,-4) \\cup(-4,0) \\cup(0,4) \\cup(4, \\infty)$",
+    "data_topic": "college_math.precalculus"
+  },
+  {
+    "idx": 2337,
+    "question": "Consider the set of all vectors $\\left[\\begin{array}{l}x \\\\ y\\end{array}\\right] \\in \\mathbb{R}^{2}$ such that $x+y \\geq 0$. Is this a subspace of $\\mathbb{R}^{2}$ ?",
+    "reference_answer": "No. It is not closed under scalar multiplication.",
+    "data_topic": "college_math.linear_algebra"
+  },
+  {
+    "idx": 431,
+    "question": "A motorboat leaves a harbor and travels at an average speed of $8 \\mathrm{mph}$ toward a small island. Two hours later a cabin cruiser leaves the same harbor and travels at an average speed of $16 \\mathrm{mph}$ toward the same island. In how many hours after the cabin cruiser leaves will the cabin cruiser be alongside the motorboat?",
+    "reference_answer": "2",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 1538,
+    "question": "For all $x \\geq 0,4 x-9 \\leq f(x) \\leq x^{2}-4 x+7$. Find $\\lim _{x \\rightarrow 4} f(x)$.",
+    "reference_answer": "7",
+    "data_topic": "college_math.calculus"
+  },
+  {
+    "idx": 425,
+    "question": "Find the slope of the line through the points $(12,-19)$ and $(6,14)$.",
+    "reference_answer": "$-\\frac{11}{2}$",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 1216,
+    "question": "Carbon-14 cannot be used to date inorganic material such as rocks, but there are many other methods of radiometric dating which estimate the age of rocks. One of them, RubidiumStrontium dating, uses Rubidium-87 which decays to Strontium-87 with a half-life of 50 billion years. Use Equation 6.5 to express the amount of Rubidium-87 left from an initial 2.3 micrograms as a function of time $t$ in billions of years. Research this and other radiometric techniques and discuss the margins of error for various methods with your classmates.",
+    "reference_answer": "$A(t)=2.3 e^{-0.0138629 t}$",
+    "data_topic": "college_math.precalculus"
+  },
+  {
+    "idx": 2214,
+    "question": "Suppose that a simple linear model is fit to data. An analysis of the residuals indicates that there is no reason to doubt that the model is correct; the ANOVA test indicates that there is substantial evidence against the null hypothesis of no relationship between the response and predictor. The value of $R^{2}$ is found to be 0.05 . What is the interpretation of this number and what are the practical consequences?",
+    "reference_answer": "$R^{2}=0.05$ indicates that the linear model explains only $5 \\%$ of the variation in the response, so the model will not have much predictive power.",
+    "data_topic": "college_math.probability"
+  },
+  {
+    "idx": 1916,
+    "question": "A beam 4 meters long has density $\\sigma(x)=x^{3}$ at distance $x$ from the left end of the beam. Find the center of mass $\\bar{x}$.",
+    "reference_answer": "$16 / 5$",
+    "data_topic": "college_math.calculus"
+  },
+  {
+    "idx": 1887,
+    "question": "Find the area bounded by the curves: $y=x^{2}-2 x$ and $y=x-2 $",
+    "reference_answer": "$1 / 6$",
+    "data_topic": "college_math.calculus"
+  },
+  {
+    "idx": 1160,
+    "question": "Find the real solutions of the polynomial equation $x^{3}-7 x^{2}=7-x$.",
+    "reference_answer": "$x=7$",
+    "data_topic": "college_math.precalculus"
+  },
+  {
+    "idx": 2341,
+    "question": "Decide whether\n$$\n\\mathbf{v}=\\left[\\begin{array}{l}\n4 \\\\\n4 \\\\\n4\n\\end{array}\\right]\n$$\nis a linear combination of the vectors\n$$\n\\mathbf{u}_{1}=\\left[\\begin{array}{r}\n3 \\\\\n1 \\\\\n-1\n\\end{array}\\right], \\quad \\mathbf{u}_{2}=\\left[\\begin{array}{r}\n8 \\\\\n0 \\\\\n-1\n\\end{array}\\right] \\quad \\text { and } \\quad \\mathbf{u}_{3}=\\left[\\begin{array}{r}\n2 \\\\\n-2 \\\\\n1\n\\end{array}\\right]\n$$\nIf yes, find the coefficients.",
+    "reference_answer": "The system\n\n$$\n\\left[\\begin{array}{l}\n4 \\\\\n4 \\\\\n4\n\\end{array}\\right]=a_{1}\\left[\\begin{array}{r}\n3 \\\\\n1 \\\\\n-1\n\\end{array}\\right]+a_{2}\\left[\\begin{array}{r}\n8 \\\\\n0 \\\\\n-1\n\\end{array}\\right]+a_{3}\\left[\\begin{array}{r}\n2 \\\\\n-2 \\\\\n1\n\\end{array}\\right]\n$$\n\nhas no solution.",
+    "data_topic": "college_math.linear_algebra"
+  },
+  {
+    "idx": 587,
+    "question": "Jack can wash and wax the family car in one hour less than Bob can. The two working together can complete the job in $1 \\frac{1}{5}$ hours. How much time would each require if they worked alone?",
+    "reference_answer": "2 and 3",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 951,
+    "question": "Solve: $\\sqrt{2 x+2}=3+\\sqrt{2 x-1}$",
+    "reference_answer": "no solution",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 949,
+    "question": "Solve: $n^{2}+4 n=12$",
+    "reference_answer": "$2,-6$",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 2734,
+    "question": "Find the general solution: $y^{\\prime \\prime \\prime}+5 y^{\\prime \\prime}+9 y^{\\prime}+5 y=0$",
+    "reference_answer": "$y=c_{1} e^{-x}+e^{-2 x}\\left(c_{1} \\cos x+c_{2} \\sin x\\right)$",
+    "data_topic": "college_math.differential_equation"
+  },
+  {
+    "idx": 2181,
+    "question": "Suppose four fair coins are flipped, and let $Y$ be the number of pairs of coins which land the same way (i.e., the number of pairs that are either both heads or both tails). Compute the exact distribution of $Y$.",
+    "reference_answer": "$p_{Y}(y)=1 / 2$ for $y=1$, 2; otherwise, $p_{Y}(y)=0$",
+    "data_topic": "college_math.probability"
+  },
+  {
+    "idx": 2169,
+    "question": "Suppose a baseball pitcher throws fastballs $80 \\%$ of the time and curveballs $20 \\%$ of the time. Suppose a batter hits a home run on $8 \\%$ of all fastball pitches, and on $5 \\%$ of all curveball pitches. What is the probability that this batter will hit a home run on this pitcher's next pitch?",
+    "reference_answer": "0.074",
+    "data_topic": "college_math.probability"
+  },
+  {
+    "idx": 1219,
+    "question": "Solve the equation: $|x-4|=x-5$",
+    "reference_answer": "no solution",
+    "data_topic": "college_math.precalculus"
+  },
+  {
+    "idx": 1116,
+    "question": "Expand the given logarithm and simplify: $\\log \\left(\\frac{100 x \\sqrt{y}}{\\sqrt[3]{10}}\\right)$",
+    "reference_answer": "$\\frac{5}{3}+\\log (x)+\\frac{1}{2} \\log (y)$",
+    "data_topic": "college_math.precalculus"
+  },
+  {
+    "idx": 272,
+    "question": "Solve the following system of equations by elimination:\n$-7 x+10 y=13$\n$4 x+9 y=22$",
+    "reference_answer": "$(1,2)$",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 2316,
+    "question": "Determine if the system is consistent. If so, is the solution unique?\n$$\n\\begin{gathered}\nx+2 y+z-w=2 \\\\\nx-y+z+w=0 \\\\\n2 x+y-z=1 \\\\\n4 x+2 y+z=3\n\\end{gathered}\n$$",
+    "reference_answer": "The solution is: $x=\\frac{1}{3}-\\frac{1}{3} t, y=\\frac{2}{3}+\\frac{2}{3} t, z=\\frac{1}{3}, w=t$.",
+    "data_topic": "college_math.linear_algebra"
+  },
+  {
+    "idx": 1375,
+    "question": "Approximate the given value to three decimal places: $\\sin (392.994)$",
+    "reference_answer": "$\\sin (392.994) \\approx-0.291$",
+    "data_topic": "college_math.precalculus"
+  },
+  {
+    "idx": 913,
+    "question": "Divide: $\\frac{48 k^{2}-70 k+16}{6 k-2}$",
+    "reference_answer": "$8 k-9-\\frac{1}{3 k-1}$",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 2402,
+    "question": "Let\n$$\nA=\\left[\\begin{array}{ll}\n2 & 1 \\\\\n3 & 0\n\\end{array}\\right]\n$$\nFind $A^{-1}$ if possible. If $A^{-1}$ does not exist, explain why.",
+    "reference_answer": "$\\left[\\begin{array}{ll}2 & 1 \\\\ 3 & 0\\end{array}\\right]^{-1}=\\left[\\begin{array}{cc}0 & \\frac{1}{3} \\\\ 1 & -\\frac{2}{3}\\end{array}\\right]$",
+    "data_topic": "college_math.linear_algebra"
+  },
+  {
+    "idx": 119,
+    "question": "Given $f(n)=-2|-n-2|+1$, find $f(-6)$",
+    "reference_answer": "-7",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 197,
+    "question": "At a constant temperature, the volume of a gas varies inversely as the pres- sure. If the pressure of a certain gas is 40 newtons per square meter when the volume is 600 cubic meters what will the pressure be when the volume is reduced by 240 cubic meters?",
+    "reference_answer": "$100 \\mathrm{~N}$",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 417,
+    "question": "Solve the following system of equations by elimination:\n$2 x-y=5$\n$5 x+2 y=-28$",
+    "reference_answer": "$(-2,-9)$",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 2073,
+    "question": "Find the directional derivative of $f(x, y)=x^{2}+y^{2}-1$ at the point $P=(1,1)$ in the direction of $\\mathbf{v}=\\left(\\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}\\right)$.",
+    "reference_answer": "$\\quad 2 \\sqrt{2} $",
+    "data_topic": "college_math.vector_calculus"
+  },
+  {
+    "idx": 2788,
+    "question": "A 200 gallon tank initially contains 100 gallons of water with 20 pounds of salt. A salt solution with $1 / 4$ pound of salt per gallon is added to the tank at $4 \\mathrm{gal} / \\mathrm{min}$, and the resulting mixture is drained out at $2 \\mathrm{gal} / \\mathrm{min}$. Find the quantity of salt in the tank as it's about to overflow.",
+    "reference_answer": "$Q(50)=47.5$ (pounds)",
+    "data_topic": "college_math.differential_equation"
+  },
+  {
+    "idx": 1476,
+    "question": "Jeff can walk comfortably at 3 miles per hour. Find a linear function $d$ that represents the total distance Jeff can walk in $t$ hours, assuming he doesn't take any breaks.",
+    "reference_answer": "$d(t)=3 t, t \\geq 0$.",
+    "data_topic": "college_math.precalculus"
+  },
+  {
+    "idx": 2530,
+    "question": "Find a fundamental set of solutions: $\\left(D^{2}+9\\right)^{3} D^{2} y=0$",
+    "reference_answer": "$\\left\\{\\cos 3 x, x \\cos 3 x, x^{2} \\cos 3 x, \\sin 3 x, x \\sin 3 x, x^{2} \\sin 3 x, 1, x\\right\\}$",
+    "data_topic": "college_math.differential_equation"
+  },
+  {
+    "idx": 2625,
+    "question": "Find the general solution: $\\mathbf{y}^{\\prime}=\\left[\\begin{array}{rr}34 & 52 \\\\ -20 & -30\\end{array}\\right] \\mathbf{y}$",
+    "reference_answer": "$\\mathbf{y}=c_{1} e^{2 t}\\left[\\begin{array}{c}\\sin 4 t-8 \\cos 4 t \\\\ 5 \\cos 4 t\\end{array}\\right]+c_{2} e^{2 t}\\left[\\begin{array}{c}-\\cos 4 t-8 \\sin 4 t \\\\ 5 \\sin 4 t\\end{array}\\right]$",
+    "data_topic": "college_math.differential_equation"
+  },
+  {
+    "idx": 2105,
+    "question": "Find the equation of the tangent plane to the surface $z=f(x, y)$ at the point $P$: $f(x, y)=x+2 y$, $P=(2,1,4)$.",
+    "reference_answer": "$x+2 y=z $",
+    "data_topic": "college_math.vector_calculus"
+  },
+  {
+    "idx": 369,
+    "question": "How many ounces of pure bran flakes must be added to 50 oz of cereal that is $40 \\%$ bran flakes to produce a mixture that is $50 \\%$ bran flakes?",
+    "reference_answer": "10",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 638,
+    "question": "Solve: $\\frac{\\frac{x}{3 x-2}}{\\frac{x}{9 x^{2}-4}}$",
+    "reference_answer": "$3 x+2$",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 513,
+    "question": "Solve each equation by completing the square: $x^{2}-16 x+55=0$",
+    "reference_answer": "11,5",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 454,
+    "question": "Simplify: $\\frac{32 x^{2}}{28 x^{2}+28 x}$",
+    "reference_answer": "$\\frac{8 x}{7(x+1)}$",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 1283,
+    "question": "Find the domain of the function: $f(x)=\\sqrt[4]{\\log _{4}(x)}$",
+    "reference_answer": "$[1, \\infty)$",
+    "data_topic": "college_math.precalculus"
+  },
+  {
+    "idx": 721,
+    "question": "A kerosene lamp is 95 years old, and an electric lamp is 55 years old. How many years ago was the kerosene lamp twice the age of the electric lamp?",
+    "reference_answer": "15",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 2668,
+    "question": "Find the general solution of the given Euler equation on $(0, \\infty)$: $x^{2} y^{\\prime \\prime}-6 y=0$",
+    "reference_answer": "$y=c_{1} x^{3}+\\frac{c_{2}}{x^{2}}$",
+    "data_topic": "college_math.differential_equation"
+  },
+  {
+    "idx": 2586,
+    "question": "Find the general solution: $y^{\\prime \\prime}+5 y^{\\prime}-6 y=0$",
+    "reference_answer": "$y=c_{1} e^{-6 x}+c_{2} e^{x}$",
+    "data_topic": "college_math.differential_equation"
+  },
+  {
+    "idx": 2109,
+    "question": "Evaluate the integral\n\n$$\n\\int_{-\\infty}^{\\infty} e^{-x^{2}} d x\n$$\n\nusing anything you have learned so far.",
+    "reference_answer": "$\\sqrt{\\pi}$",
+    "data_topic": "college_math.vector_calculus"
+  },
+  {
+    "idx": 872,
+    "question": "Solve: $\\frac{1+\\frac{1}{x}}{1-\\frac{1}{x^{2}}}$",
+    "reference_answer": "$\\frac{x}{x-1}$",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 702,
+    "question": "Solve the equation: $-14=x-18$",
+    "reference_answer": "4",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 439,
+    "question": "The drag force on a boat varies jointly as the wetted surface area and the square of the velocity of a boat. If a boat going $6.5 \\mathrm{mph}$ experiences a drag force of $86 \\mathrm{~N}$ when the wetted surface area is $41.2 \\mathrm{ft}^{2}$, how fast must a boat with $28.5 \\mathrm{ft}^{2}$ of wetted surface area go in order to experience a drag force of $94 \\mathrm{~N} ?$",
+    "reference_answer": "$8.2 \\mathrm{mph}$",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 2696,
+    "question": "An object with mass $m$ moves in the orbit $r=r_{0} e^{\\gamma \\theta}$ under a central force\n\n$$\n\\mathbf{F}(r, \\theta)=f(r)(\\cos \\theta \\mathbf{i}+\\sin \\theta \\mathbf{j}) .\n$$\n\nFind $f$.",
+    "reference_answer": "$f(r)=-\\frac{m h^{2}\\left(\\gamma^{2}+1\\right)}{r^{3}}$",
+    "data_topic": "college_math.differential_equation"
+  },
+  {
+    "idx": 824,
+    "question": "Simplify: $3 \\sqrt{24}-3 \\sqrt{27}+2 \\sqrt{6}+2 \\sqrt{8}$",
+    "reference_answer": "$8 \\sqrt{6}-9 \\sqrt{3}+4 \\sqrt{2}$",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 1783,
+    "question": "Compute the limit: $\\lim _{x \\rightarrow 0^{+}} \\frac{\\sqrt{2-x^{2}}}{x} $. If a limit does not exist, explain why.",
+    "reference_answer": "does not exist",
+    "data_topic": "college_math.calculus"
+  },
+  {
+    "idx": 1596,
+    "question": "Find the antiderivative: $\\int x e^{x^{2}} d x $",
+    "reference_answer": "$(1 / 2) e^{x^{2}}+C$",
+    "data_topic": "college_math.calculus"
+  },
+  {
+    "idx": 1196,
+    "question": "Solve the equation, giving the exact solutions which lie in $[0,2 \\pi)$: $\\sin (6 x) \\cos (x)=-\\cos (6 x) \\sin (x)$",
+    "reference_answer": "$x=0, \\frac{\\pi}{7}, \\frac{2 \\pi}{7}, \\frac{3 \\pi}{7}, \\frac{4 \\pi}{7}, \\frac{5 \\pi}{7}, \\frac{6 \\pi}{7}, \\pi, \\frac{8 \\pi}{7}, \\frac{9 \\pi}{7}, \\frac{10 \\pi}{7}, \\frac{11 \\pi}{7}, \\frac{12 \\pi}{7}, \\frac{13 \\pi}{7}$",
+    "data_topic": "college_math.precalculus"
+  },
+  {
+    "idx": 2619,
+    "question": "Find the general solution of the given Euler equation on $(0, \\infty)$: $x^{2} y^{\\prime \\prime}+7 x y^{\\prime}+8 y=0$",
+    "reference_answer": "$y=c_{1} x^{-4}+c_{2} x^{-2}$",
+    "data_topic": "college_math.differential_equation"
+  },
+  {
+    "idx": 937,
+    "question": "Solve the absolute value equation: $|n|=7$",
+    "reference_answer": "$7,-7$",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 1979,
+    "question": "Determine whether the series converges or diverges: $\\sum_{n=1}^{\\infty} \\frac{1}{n^{\\pi / 4}} $",
+    "reference_answer": "diverges",
+    "data_topic": "college_math.calculus"
+  },
+  {
+    "idx": 1896,
+    "question": "Describe the concavity of the function: $y=3 x^{4}-4 x^{3} $",
+    "reference_answer": "concave up when $x<0$ or $x>2 / 3$, concave down when $0<x<2 / 3$",
+    "data_topic": "college_math.calculus"
+  },
+  {
+    "idx": 2520,
+    "question": "Find the general solution of the given Euler equation on $(0, \\infty)$: $3 x^{2} y^{\\prime \\prime}-x y^{\\prime}+y=0$",
+    "reference_answer": "$y=c_{1} x+c_{2} x^{1 / 3}$",
+    "data_topic": "college_math.differential_equation"
+  },
+  {
+    "idx": 2489,
+    "question": "Let $B=\\left\\{\\left[\\begin{array}{r}1 \\\\ -1 \\\\ 2\\end{array}\\right],\\left[\\begin{array}{l}2 \\\\ 1 \\\\ 2\\end{array}\\right],\\left[\\begin{array}{r}-1 \\\\ 0 \\\\ 2\\end{array}\\right]\\right\\}$ be a basis of $\\mathbb{R}^{3}$ and let $\\vec{x}=\\left[\\begin{array}{r}5 \\\\ -1 \\\\ 4\\end{array}\\right]$ be a vector in $\\mathbb{R}^{2}$. Find $C_{B}(\\vec{x})$.",
+    "reference_answer": "$C_{B}(\\vec{x})=\\left[\\begin{array}{r}2 \\\\ 1 \\\\ -1\\end{array}\\right]$",
+    "data_topic": "college_math.linear_algebra"
+  },
+  {
+    "idx": 1745,
+    "question": "Find all critical points of the function $y=3 x^{4}-4 x^{3} $. Identify them as local maximum points, local minimum points, or neither.",
+    "reference_answer": "$\\min$ at $x=1$",
+    "data_topic": "college_math.calculus"
+  },
+  {
+    "idx": 2515,
+    "question": "A 3200-lb car is moving at $64 \\mathrm{ft} / \\mathrm{s}$ down a 30-degree grade when it runs out of fuel. Find its velocity after that if friction exerts a resistive force with magnitude proportional to the square of the speed, with $k=1 \\mathrm{lb}-\\mathrm{s}^{2} / \\mathrm{ft}^{2}$. Also find its terminal velocity.",
+    "reference_answer": "$v=-\\frac{40\\left(13+3 e^{-4 t / 5}\\right)}{13-3 e^{-4 t / 5}} ;-40 \\mathrm{ft} / \\mathrm{s}$",
+    "data_topic": "college_math.differential_equation"
+  },
+  {
+    "idx": 0,
+    "question": "Simplify: $-10-4(n-5)$",
+    "reference_answer": "$10-4 n$",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 1567,
+    "question": "Find the derivative of the function: $\\sqrt{1-\\sin ^{2} x} $",
+    "reference_answer": "$\\frac{-\\sin x \\cos x}{\\sqrt{1-\\sin ^{2} x}}$",
+    "data_topic": "college_math.calculus"
+  },
+  {
+    "idx": 1246,
+    "question": "Solve the equation: $\\pi-2 \\arcsin (x)=2 \\pi$",
+    "reference_answer": "$x=-1$",
+    "data_topic": "college_math.precalculus"
+  },
+  {
+    "idx": 2768,
+    "question": "Find the Wronskian of a given set $\\left\\{y_{1}, y_{2}\\right\\}$ of solutions of $(3 x-1) y^{\\prime \\prime}-(3 x+2) y^{\\prime}-(6 x-8) y=0$, given that $y_{1}=e^{2 x}$.",
+    "reference_answer": "$y_{2}=x e^{-x}$",
+    "data_topic": "college_math.differential_equation"
+  },
+  {
+    "idx": 2466,
+    "question": "Find the eigenvalues and an orthonormal basis of eigenvectors for the matrix\n$$\nA=\\left[\\begin{array}{ccc}\n\\frac{1}{3} & \\frac{1}{6} \\sqrt{3} \\sqrt{2} & \\frac{1}{6} \\sqrt{3} \\sqrt{6} \\\\\n\\frac{1}{6} \\sqrt{3} \\sqrt{2} & \\frac{3}{2} & \\frac{1}{12} \\sqrt{2} \\sqrt{6} \\\\\n\\frac{1}{6} \\sqrt{3} \\sqrt{6} & \\frac{1}{12} \\sqrt{2} \\sqrt{6} & \\frac{7}{6}\n\\end{array}\\right]\n$$\nHint: The eigenvalues are 1,2,-2.",
+    "reference_answer": "eigenvectors:\n\n$$\n\\left\\{\\left[\\begin{array}{c}\n-\\frac{1}{3} \\sqrt{3} \\\\\n\\frac{1}{2} \\sqrt{2} \\\\\n\\frac{1}{6} \\sqrt{6}\n\\end{array}\\right]\\right\\} \\leftrightarrow 1,\\left\\{\\left[\\begin{array}{c}\n\\frac{1}{3} \\sqrt{3} \\\\\n0 \\\\\n\\frac{1}{3} \\sqrt{2} \\sqrt{3}\n\\end{array}\\right]\\right\\} \\leftrightarrow-2,\\left\\{\\left[\\begin{array}{c}\n\\frac{1}{3} \\sqrt{3} \\\\\n\\frac{1}{2} \\sqrt{2} \\\\\n-\\frac{1}{6} \\sqrt{6}\n\\end{array}\\right]\\right\\} \\leftrightarrow 2 .\n$$\n\nThen the columns of $U$ are these vectors",
+    "data_topic": "college_math.linear_algebra"
+  },
+  {
+    "idx": 1175,
+    "question": "Expand the given logarithm and simplify: $\\log _{2}\\left(\\frac{128}{x^{2}+4}\\right)$",
+    "reference_answer": "$7-\\log _{2}\\left(x^{2}+4\\right)$",
+    "data_topic": "college_math.precalculus"
+  },
+  {
+    "idx": 1828,
+    "question": "Compute the limit: $\\lim _{x \\rightarrow 2} \\frac{x^{2}+x-12}{x-2} $. If a limit does not exist, explain why.",
+    "reference_answer": "undefined",
+    "data_topic": "college_math.calculus"
+  },
+  {
+    "idx": 859,
+    "question": "Solve the equation: $\\log _{2}-8 r=1$",
+    "reference_answer": "$-\\frac{1}{4}$",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 734,
+    "question": "Divide: $\\frac{4 n^{2}-23 n-38}{4 n+5}$",
+    "reference_answer": "$n-7-\\frac{3}{4 n+5}$",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 1065,
+    "question": "Solve the equation analytically: $\\log _{5}\\left(18-x^{2}\\right)=\\log _{5}(6-x)$",
+    "reference_answer": "$x=-3,4$",
+    "data_topic": "college_math.precalculus"
+  },
+  {
+    "idx": 1601,
+    "question": "Find the antiderivative: $\\int \\sin ^{4} x d x $",
+    "reference_answer": "$3 x / 8-(\\sin 2 x) / 4+(\\sin 4 x) / 32+C$",
+    "data_topic": "college_math.calculus"
+  },
+  {
+    "idx": 1604,
+    "question": "Find an equation for the tangent line to $\\sin ^{2}(x)$ at $x=\\pi / 3$.",
+    "reference_answer": "$\\sqrt{3} x / 2+3 / 4-\\sqrt{3} \\pi / 6$",
+    "data_topic": "college_math.calculus"
+  },
+  {
+    "idx": 2380,
+    "question": "Find the matrix for $T(\\vec{w})=\\operatorname{proj}_{\\vec{v}}(\\vec{w})$ where $\\vec{v}=\\left[\\begin{array}{lll}1 & -2 & 3\\end{array}\\right]^{T}$.",
+    "reference_answer": "Recall that $\\operatorname{proj}_{\\vec{u}}(\\vec{v})=\\frac{\\vec{v} \\vec{u}}{\\|\\vec{u}\\|^{2}} \\vec{u}$ and so the desired matrix has $i^{t h}$ column equal to $\\operatorname{proj}_{\\vec{u}}\\left(\\vec{e}_{i}\\right)$. Therefore, the matrix desired is\n\n$$\n\\frac{1}{14}\\left[\\begin{array}{rrr}\n1 & -2 & 3 \\\\\n-2 & 4 & -6 \\\\\n3 & -6 & 9\n\\end{array}\\right]\n$$",
+    "data_topic": "college_math.linear_algebra"
+  },
+  {
+    "idx": 2062,
+    "question": "Compute the gradient $\\nabla f$ for the function $f(x, y)=x^{2}+y^{2}-1$.",
+    "reference_answer": "$(2 x, 2 y)$",
+    "data_topic": "college_math.vector_calculus"
+  },
+  {
+    "idx": 2630,
+    "question": "Find the general solution: $y^{\\prime \\prime}+8 y^{\\prime}+7 y=0$",
+    "reference_answer": "$y=c_{1} e^{-7 x}+c_{2} e^{-x}$",
+    "data_topic": "college_math.differential_equation"
+  },
+  {
+    "idx": 1999,
+    "question": "A thin plate lies in the region contained by $y=x^{1 / 3}$ and the $x$-axis between $x=0$ and $x=1$. Find the centroid.",
+    "reference_answer": "$\\bar{x}=4 / 7, \\bar{y}=2 / 5$",
+    "data_topic": "college_math.calculus"
+  },
+  {
+    "idx": 608,
+    "question": "Add or subtract the rational expressions and simplify: $\\frac{x-1}{4 x}-\\frac{2 x+3}{x}$",
+    "reference_answer": "$\\frac{-7 x-13}{4 x}$",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 471,
+    "question": "Find the inverse of the function: $f(x)=(x-2)^{5}+3$",
+    "reference_answer": "$f^{-1}(x)=\\sqrt[5]{x-3}+2$",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 2139,
+    "question": "The Poisson distribution with parameter $\\lambda=.3$ has been assigned for the outcome of an experiment. Let $X$ be the outcome function. Find $P(X=0)$, $P(X=1)$, and $P(X>1)$.",
+    "reference_answer": ".7408,.2222, .0370",
+    "data_topic": "college_math.probability"
+  },
+  {
+    "idx": 2436,
+    "question": "If $n$ is an integer, is it always true that $(\\cos \\theta-i \\sin \\theta)^{n}=\\cos (n \\theta)-i \\sin (n \\theta)$ ? Explain.",
+    "reference_answer": "Yes, this is true.\n\n$$\n\\begin{aligned}\n(\\cos \\theta-i \\sin \\theta)^{n} & =(\\cos (-\\theta)+i \\sin (-\\theta))^{n} \\\\\n& =\\cos (-n \\theta)+i \\sin (-n \\theta) \\\\\n& =\\cos (n \\theta)-i \\sin (n \\theta)\n\\end{aligned}\n$$",
+    "data_topic": "college_math.linear_algebra"
+  },
+  {
+    "idx": 152,
+    "question": "Find product: $\\left(-\\frac{17}{9}\\right)\\left(-\\frac{3}{5}\\right)$",
+    "reference_answer": "$-\\frac{19}{20}$",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 2077,
+    "question": "Find the Laplacian of the function $f(x, y, z)=x^{3}+y^{3}+z^{3}$.",
+    "reference_answer": "$6(x+y+z) $",
+    "data_topic": "college_math.vector_calculus"
+  },
+  {
+    "idx": 2707,
+    "question": "Solve the given homogeneous equation implicitly: $y^{\\prime}=\\frac{x^{3}+x^{2} y+3 y^{3}}{x^{3}+3 x y^{2}}$",
+    "reference_answer": "$\\frac{y}{x}+\\frac{y^{3}}{x^{3}}=\\ln |x|+c$",
+    "data_topic": "college_math.differential_equation"
+  },
+  {
+    "idx": 800,
+    "question": "Reduce the following radical: $\\sqrt[12]{x^{6} y^{9}}$",
+    "reference_answer": "$\\sqrt[4]{x^{2} y^{3}}$",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 2182,
+    "question": "Suppose $X$ has density $f$ and $f(x)>f(y)$ whenever $0<x<1<y<2$. Does it follow that $P(0<X<1)>P(1<X<2)$ ? Explain.",
+    "reference_answer": "Yes",
+    "data_topic": "college_math.probability"
+  },
+  {
+    "idx": 364,
+    "question": "Simplify the expression: $\\frac{x-10}{35 x+21} \\div \\frac{7}{35 x+21}$",
+    "reference_answer": "$\\frac{x-10}{7}$",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 1889,
+    "question": "Compute the limit: $\\lim _{x \\rightarrow 0} \\frac{\\cot (4 x)}{\\csc (3 x)} $",
+    "reference_answer": "$3 / 4$",
+    "data_topic": "college_math.calculus"
+  },
+  {
+    "idx": 1684,
+    "question": "Compute the limit: $\\lim _{x \\rightarrow \\infty} x^{1 / x} . $",
+    "reference_answer": "1",
+    "data_topic": "college_math.calculus"
+  },
+  {
+    "idx": 2596,
+    "question": "Find a fundamental set of Frobenius solutions for the equation: $2 x^{2}\\left(1+x+x^{2}\\right) y^{\\prime \\prime}+x\\left(3+3 x+5 x^{2}\\right) y^{\\prime}-y=0$. Compute $a_{0}, a_{1} \\ldots, a_{N}$ for $N$ at least 7 in each solution.",
+    "reference_answer": "$y_{1}=x^{1 / 2}\\left(1-\\frac{1}{5} x-\\frac{2}{35} x^{2}+\\frac{31}{315} x^{3}+\\cdots\\right)$\n$y_{2}=x^{-1}\\left(1+x+\\frac{1}{2} x^{2}-\\frac{1}{6} x^{3}+\\cdots\\right)$",
+    "data_topic": "college_math.differential_equation"
+  },
+  {
+    "idx": 1164,
+    "question": "Solve the inequality. Express the exact answer in interval notation, restricting your attention to $0 \\leq x \\leq 2 \\pi$: $\\cot (x) \\leq 4$",
+    "reference_answer": "$\\left(-\\frac{\\pi}{6}, \\frac{\\pi}{6}\\right)$",
+    "data_topic": "college_math.precalculus"
+  },
+  {
+    "idx": 2810,
+    "question": "Find the general solution: $2 y^{\\prime \\prime \\prime}+3 y^{\\prime \\prime}-2 y^{\\prime}-3 y=0$",
+    "reference_answer": "$y=c_{1} e^{x}+c_{2} e^{-x}+c_{3} e^{-3 x / 2}$",
+    "data_topic": "college_math.differential_equation"
+  },
+  {
+    "idx": 2757,
+    "question": "Find the general solution: $x y^{\\prime}+3 y=0$",
+    "reference_answer": "$y=\\frac{c}{x^{3}}$",
+    "data_topic": "college_math.differential_equation"
+  },
+  {
+    "idx": 1690,
+    "question": "You are designing a poster to contain a fixed amount $A$ of printing (measured in square centimeters) and have margins of $a$ centimeters at the top and bottom and $b$ centimeters at the sides. Find the ratio of vertical dimension to horizontal dimension of the printed area on the poster if you want to minimize the amount of posterboard needed.",
+    "reference_answer": "$a / b$",
+    "data_topic": "college_math.calculus"
+  },
+  {
+    "idx": 785,
+    "question": "Find quotient: $\\frac{-49}{-7}$",
+    "reference_answer": "7",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 54,
+    "question": "Solve the equation: $625^{2 x}=25$",
+    "reference_answer": "$\\frac{1}{4}$",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 586,
+    "question": "Combine the following radicals: $\\sqrt[3]{5} \\sqrt{6}$",
+    "reference_answer": "$\\sqrt[6]{5400}$",
+    "data_topic": "college_math.algebra"
+  },
+  {
+    "idx": 337,
+    "question": "Simplify and express with positive exponents: $\\frac{\\left(x^{\\frac{1}{2}} y^{0}\\right)^{-\\frac{4}{3}}}{y^{4} \\cdot x^{-2} y^{-\\frac{2}{3}}}$",
+    "reference_answer": "$\\frac{x^{\\frac{4}{3}}}{y^{\\frac{10}{3}}}$",
+    "data_topic": "college_math.algebra"
+  }
+]

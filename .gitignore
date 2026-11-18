@@ -1,0 +1,10 @@
+# Ne jamais mettre sur GitHub : modèles, environnement, résultats bruts, journaux
+hf_cache/
+env/
+pip_cache/
+conda_pkgs/
+runs/
+logs/
+*.tmp
+__pycache__/
+*.pyc

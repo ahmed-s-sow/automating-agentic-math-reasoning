@@ -1,0 +1,502 @@
+[
+  {
+    "idx": 353,
+    "question": "Mark has 13 trees in his backyard . If he plants 12 more , how many trees will he have ?",
+    "reference_answer": "25"
+  },
+  {
+    "idx": 58,
+    "question": "Sam had 10 socks . If he threw away 3 old ones that did n't fit and bought 36 new ones , how many socks would he have ?",
+    "reference_answer": "43"
+  },
+  {
+    "idx": 91,
+    "question": "Alyssa has 36 books . Nancy has 7 times more books than Alyssa . How many books does Nancy have ?",
+    "reference_answer": "252"
+  },
+  {
+    "idx": 283,
+    "question": "Sara had 100 pennies and 783 quarters in her bank . Her dad borrowed 271 quarters from Sara . How many quarters does she have now ?",
+    "reference_answer": "512"
+  },
+  {
+    "idx": 266,
+    "question": "While shopping , Emily bought 5 green towels and 30 white towels . If she gave her mother 26 of them , how many towels did Emily end up with ?",
+    "reference_answer": "9"
+  },
+  {
+    "idx": 122,
+    "question": "A painter needed to paint 10 rooms in a building . Each room takes 8 hours to paint . If he already painted 8 rooms , how much longer will he take to paint the rest ?",
+    "reference_answer": "16"
+  },
+  {
+    "idx": 158,
+    "question": "Marilyn starts with 51 bottle caps . She shares 36 with Nancy . How many bottle caps does Marilyn end with ?",
+    "reference_answer": "15"
+  },
+  {
+    "idx": 33,
+    "question": "Tom had to wash 10 short sleeve shirts and 25 long sleeve shirts before school . If he had only washed 5 of them by the time school started , how many did he not wash ?",
+    "reference_answer": "30"
+  },
+  {
+    "idx": 74,
+    "question": "For the school bake sale Maria made 19 cupcakes . If she sold 5 of them and then made 10 more , how many cupcakes would she have ?",
+    "reference_answer": "24"
+  },
+  {
+    "idx": 172,
+    "question": "While playing at the arcade , Ned won 26 tickets playing ' whack a mole ' and 19 tickets playing ' skee ball ' . If he was trying to buy candy that cost 9 tickets a piece , how many could he buy ?",
+    "reference_answer": "5"
+  },
+  {
+    "idx": 268,
+    "question": "The school cafeteria ordered 42 red apples and 7 green apples for students lunches . But , if only 9 students wanted fruit , how many extra did the cafeteria end up with ?",
+    "reference_answer": "40"
+  },
+  {
+    "idx": 2,
+    "question": "For his car , Mike spent $ 118.54 on speakers and $ 106.33 on new tires . Mike wanted 3 CD 's for $ 4.58 but decided not to . In total , how much did Mike spend on car parts ?",
+    "reference_answer": "224.87"
+  },
+  {
+    "idx": 224,
+    "question": "Megan had 217 markers . Robert gave her 109 more markers . How many markers does Megan have altogether ?",
+    "reference_answer": "326"
+  },
+  {
+    "idx": 176,
+    "question": "Mike had 15 video games but 9 of them were n't working . If he wanted to sell the working games for $ 5 each , how much money could he earn ?",
+    "reference_answer": "30"
+  },
+  {
+    "idx": 102,
+    "question": "Kyle bought a boat for 4500 dollars . 5 years later he sold it for 3600 dollars . What percent of the purchase price did Kyle lose ?",
+    "reference_answer": "20"
+  },
+  {
+    "idx": 5,
+    "question": "Donna weighs 69 pounds . Willie weighs 51 pounds . How much heavier is Donna than Willie ?",
+    "reference_answer": "18"
+  },
+  {
+    "idx": 50,
+    "question": "If there are 7 bottle caps in a box and Linda puts 7 more bottle caps inside , how many bottle caps are in the box ?",
+    "reference_answer": "14"
+  },
+  {
+    "idx": 129,
+    "question": "John earned 8 dollars for each lawn he mowed . If he had 15 lawns to mow , but forgot to mow 7 of them , how much money did he actually earn ?",
+    "reference_answer": "64"
+  },
+  {
+    "idx": 239,
+    "question": "Jose strolled to Jane 's house . It is 24 miles from Jose 's house to Jane 's house . It took Jose 12 hours to get there . How fast did Jose go ?",
+    "reference_answer": "2"
+  },
+  {
+    "idx": 86,
+    "question": "Ellen went to a garage sale to buy chairs . Each chair is 15 dollars . How much did Ellen spend for the 12 chairs she bought ?",
+    "reference_answer": "180"
+  },
+  {
+    "idx": 22,
+    "question": "Sam was collecting cans for recycling . On Saturday he filled 4 bags up and on Sunday he filled 3 more bags . If each bag had 6 cans in it , how many cans did he pick up total ?",
+    "reference_answer": "42"
+  },
+  {
+    "idx": 14,
+    "question": "For a birthday party George bought 10 regular sodas and 22 diet sodas . If his fridge would only hold 4 on each shelf , how many shelves would he fill up ?",
+    "reference_answer": "8"
+  },
+  {
+    "idx": 286,
+    "question": "Jessica , Sandy , and Jason each have 8 pencils . How many pencils do they have have in all ?",
+    "reference_answer": "24"
+  },
+  {
+    "idx": 16,
+    "question": "Ralph starts with 74 peanuts . He loses 59 . How many peanuts does Ralph end with ?",
+    "reference_answer": "15"
+  },
+  {
+    "idx": 165,
+    "question": "Terrell hiked 8.2 miles on Saturday . Then , on Sunday , he hiked another 1.6 miles . How far did Terrell hike all together ?",
+    "reference_answer": "9.8"
+  },
+  {
+    "idx": 63,
+    "question": "Mika had 20 stickers . She bought 26 stickers from a store in the mall and got 20 stickers for her birthday . Then Mika gave 6 of the stickers to her sister and used 58 to decorate a greeting card . How many stickers does Mika have left ?",
+    "reference_answer": "2"
+  },
+  {
+    "idx": 11,
+    "question": "Billy was organizing his baseball cards in a binder with 5 on each page . If he had 3 new cards and 42 old cards to put in the binder , how many pages would he use ?",
+    "reference_answer": "9"
+  },
+  {
+    "idx": 154,
+    "question": "The school cafeteria had 38 apples . If they used 20 to make lunch for the students and then bought 28 more , how many apples would they have ?",
+    "reference_answer": "46"
+  },
+  {
+    "idx": 32,
+    "question": "Scott has 4 tickets . Ernest has with 9 tickets . Ernest finds another 72 . How many tickets does Ernest end with ?",
+    "reference_answer": "81"
+  },
+  {
+    "idx": 295,
+    "question": "Ned bought 14 boxes of chocolate candy and gave 7 to his little brother . If each box has 6 pieces inside it , how many pieces did Ned still have ?",
+    "reference_answer": "42"
+  },
+  {
+    "idx": 143,
+    "question": "On her vacation last summer , Trisha walked all over New York City to buy souvenirs . First , she walked 0.11 mile from her hotel to a postcard shop . Then she walked 0.11 mile from the postcard shop to a T - shirt shop and 0.67 mile from the T - shirt shop back to the hotel . How many miles did Trisha walk in all ?",
+    "reference_answer": "0.89"
+  },
+  {
+    "idx": 178,
+    "question": "In March it rained 0.81 inches . It rained 0.35 inches less in April than in March . How much did it rain in April ?",
+    "reference_answer": "0.46"
+  },
+  {
+    "idx": 200,
+    "question": "Sara goes fishing with Melanie . Sara catches 5 trout . Melanie catches 2 times as many trout as Sara . How many trout did Melanie catch ?",
+    "reference_answer": "10"
+  },
+  {
+    "idx": 218,
+    "question": "Tom bought 12 boxes of chocolate candy and gave 7 to his little brother . If each box has 6 pieces inside it , how many pieces did Tom still have ?",
+    "reference_answer": "30"
+  },
+  {
+    "idx": 96,
+    "question": "There were 7 friends playing a video game online when 2 more players joined the game . If each player had 7 lives , how many lives did they have total ?",
+    "reference_answer": "63"
+  },
+  {
+    "idx": 187,
+    "question": "Jessica had 8 quarters in her bank . Her sister borrowed 3 of her quarters . How many quarters does Jessica have now ?",
+    "reference_answer": "5"
+  },
+  {
+    "idx": 263,
+    "question": "A restaurant made 9 hamburgers to serve during lunch . Only 3 were actually served . How many hamburgers were over from lunch ?",
+    "reference_answer": "6"
+  },
+  {
+    "idx": 325,
+    "question": "Isabel baked 3 brownies , but needed 5 total for her party . If she used 5 cups of flour on each one , how much cups of flour does she still need ?",
+    "reference_answer": "10"
+  },
+  {
+    "idx": 214,
+    "question": "One recipe calls for 0.25 teaspoon vanilla , and a second recipe requires for 0.5 teaspoon vanilla , and a third recipe calls for 0.12 teaspoon vanilla . How much vanilla is required to make all 3 recipes , in teaspoons ?",
+    "reference_answer": "0.88"
+  },
+  {
+    "idx": 300,
+    "question": "Sam grew 4 watermelons , but the rabbits ate 3 watermelons . How many watermelons does Sam have ?",
+    "reference_answer": "1"
+  },
+  {
+    "idx": 0,
+    "question": "Nancy has 7 black balloons . Mary has 4 times more black balloons than Nancy . How many black balloons does Mary have now ?",
+    "reference_answer": "28"
+  },
+  {
+    "idx": 69,
+    "question": "Lana picked 36 tulips and 37 roses to make flower bouquets . If she only used 70 of the flowers though , how many extra flowers did Lana pick ?",
+    "reference_answer": "3"
+  },
+  {
+    "idx": 261,
+    "question": "Fred went to 36 basketball games this year , but missed 35 . He went to 11 games last year . How many basketball games did Fred go to in total ?",
+    "reference_answer": "47"
+  },
+  {
+    "idx": 118,
+    "question": "A construction company is repaving a damaged road . So far , they have repaved a total of 4938 inches of the road . Today , they repaved 805 inches of the road . How many inches of the road had they repaved before today ?",
+    "reference_answer": "4133"
+  },
+  {
+    "idx": 338,
+    "question": "For the school bake sale Wendy made pastries . She baked 4 cupcakes and 29 cookies . After the sale she had 24 to take back home . How many pastries did she sell ?",
+    "reference_answer": "9"
+  },
+  {
+    "idx": 43,
+    "question": "Emily sprinted to Timothy 's house . It is 10 miles from Emily 's house to Timothy 's house . It took Emily 2 hours to get there . How fast did Emily go ?",
+    "reference_answer": "5"
+  },
+  {
+    "idx": 124,
+    "question": "Wendy picked 45 flowers for her friend ’ s wedding . She was making bouquets with 5 flowers in each one . If 35 of the flowers wilted before the wedding , how many bouquets could she still make ?",
+    "reference_answer": "2"
+  },
+  {
+    "idx": 243,
+    "question": "If Benjamin strolled 14 miles at 2 miles per hour , how long was Benjamin travelling ?",
+    "reference_answer": "7"
+  },
+  {
+    "idx": 233,
+    "question": "A chef needs to cook 16 potatoes . He has already cooked 7 . If each potato takes 5 minutes to cook , how long will it take him to cook the rest ?",
+    "reference_answer": "45"
+  },
+  {
+    "idx": 237,
+    "question": "Katie uploaded 30 pictures from her phone and 51 from her camera to facebook . If she sorted the pics into 9 different albums with the same amount of pics in each album , how many pictures were in each of the albums ?",
+    "reference_answer": "9"
+  },
+  {
+    "idx": 157,
+    "question": "Bert runs 2 miles every day . How many miles will Bert run in 3 weeks ?",
+    "reference_answer": "42"
+  },
+  {
+    "idx": 204,
+    "question": "Alyssa 's cat had 8 kittens and 8 had spots . She gave 4 to her friends . How many kittens does she now have ?",
+    "reference_answer": "4"
+  },
+  {
+    "idx": 303,
+    "question": "Jane ’ s mom picked cherry tomatoes from their backyard . If she gathered 56 cherry tomatoes and is about to place them in small jars which can contain 8 cherry tomatoes at a time , how many jars will she need ?",
+    "reference_answer": "7"
+  },
+  {
+    "idx": 201,
+    "question": "Carlos has 58 blocks . He gives 21 to Rachel . How many blocks will Carlos have ?",
+    "reference_answer": "37"
+  },
+  {
+    "idx": 95,
+    "question": "Jose has 85 peanuts . Kenya has 48 more than Jose . How many peanuts does Kenya have ?",
+    "reference_answer": "133"
+  },
+  {
+    "idx": 334,
+    "question": "Tom bought 14 boxes of chocolate candy and gave 8 to his little brother . If each box has 3 pieces inside it , how many pieces did Tom still have ?",
+    "reference_answer": "18"
+  },
+  {
+    "idx": 7,
+    "question": "There are 43 pencils in the drawer and 19 pencils on the desk . Dan placed 16 more pencils on the desk . How many pencils are now there in total ?",
+    "reference_answer": "78"
+  },
+  {
+    "idx": 109,
+    "question": "A magician was selling magic card decks for 2 dollars each . If he started with 5 decks and by the end of the day he had 3 left , how much money did he earn ?",
+    "reference_answer": "4"
+  },
+  {
+    "idx": 225,
+    "question": "A furniture store has a chair , originally priced at 78 dollars , on sale for 46 dollars . What is the percent of decrease , rounded to the nearest tenth ?",
+    "reference_answer": "41"
+  },
+  {
+    "idx": 190,
+    "question": "Jason has 18 books and he has read 9 of them . Mary has 42 books . How many books do they have together ?",
+    "reference_answer": "60"
+  },
+  {
+    "idx": 67,
+    "question": "Cade had 87 marbles . He gave 8 to Dylan . How many does he have left ?",
+    "reference_answer": "79"
+  },
+  {
+    "idx": 60,
+    "question": "A pet shelter had 17 puppies when another 55 were brought in . If 8 puppies a day are adopted , how long would it take for all of them to be adopted ?",
+    "reference_answer": "9"
+  },
+  {
+    "idx": 348,
+    "question": "Olivia was making baggies of cookies with 9 cookies in each bag . If she had 13 chocolate chip cookies and 41 oatmeal cookies , how many baggies could she make ?",
+    "reference_answer": "6"
+  },
+  {
+    "idx": 128,
+    "question": "Wendy earned 5 points for each bag of cans she recycled . If she had 11 bags , but did n't recycle 2 of them , how many points would she have earned ?",
+    "reference_answer": "45"
+  },
+  {
+    "idx": 262,
+    "question": "Sam was collecting cans for recycling . On Saturday he filled 3 bags up and on Sunday he filled 4 more bags . If each bag had 9 cans in it , how many cans did he pick up total ?",
+    "reference_answer": "63"
+  },
+  {
+    "idx": 307,
+    "question": "Dave was helping the cafeteria workers pick up lunch trays , but he could only carry 9 trays at a time . If he had to pick up 17 trays from one table and 55 trays from another , how many trips will he make ?",
+    "reference_answer": "8"
+  },
+  {
+    "idx": 210,
+    "question": "Brenda wants to split a collection of erasers into groups of 90 . Brenda has 270 erasers . How many groups will be created ?",
+    "reference_answer": "3"
+  },
+  {
+    "idx": 1,
+    "question": "Wendy bought 4 new chairs and 4 new tables for her house . If she spent 6 minutes on each piece furniture putting it together , how many minutes did it take her to finish ?",
+    "reference_answer": "48"
+  },
+  {
+    "idx": 53,
+    "question": "Sean has 223 whistles . He has 95 more whistles that Charles . How many whistles does Charles have ?",
+    "reference_answer": "128"
+  },
+  {
+    "idx": 301,
+    "question": "Tom found 15 seashells and Fred found 43 seashells on the beach . When they cleaned them , they discovered that 29 were cracked . How many seashells did they find together ?",
+    "reference_answer": "58"
+  },
+  {
+    "idx": 19,
+    "question": "Isabella ’ s hair is 18 inches long . If she gets a haircut and now her hair is 9 inches long , how much of Isabella ’ s hair got cut off ?",
+    "reference_answer": "9"
+  },
+  {
+    "idx": 255,
+    "question": "The town of Milburg has 5256 grown - ups and 2987 children . How many people live in Milburg ?",
+    "reference_answer": "8243"
+  },
+  {
+    "idx": 23,
+    "question": "Jacques earns 8.6 dollars per hour . For each hour over 40 hours he earns 12.9 dollars per hour . If he works 55.5 hours in a week , what pay should he receive ?",
+    "reference_answer": "543.95"
+  },
+  {
+    "idx": 146,
+    "question": "Shawn has 13 blocks . Mildred has with 2 blocks . Mildred finds another 84 . How many blocks does Mildred end with ?",
+    "reference_answer": "86"
+  },
+  {
+    "idx": 291,
+    "question": "Nina did a running drill to get in shape for soccer season . First , Nina ran 0.08 mile . Then she ran 0.08 mile and 0.67 mile . How many miles did Nina run in total ?",
+    "reference_answer": "0.83"
+  },
+  {
+    "idx": 49,
+    "question": "Bianca had 34 songs on her mp3 player . If she deleted 14 old songs from it and then added 44 new songs , how many songs does she have on her mp3 player ?",
+    "reference_answer": "64"
+  },
+  {
+    "idx": 282,
+    "question": "A physician 's assistant measures a child and finds that his h8 is 41.5 inches . At his last visit to the doctor 's office , the child was 38.5 inches tall . How much did the child grow , in inches ?",
+    "reference_answer": "3"
+  },
+  {
+    "idx": 340,
+    "question": "Jenny sold 24 boxes of Trefoils . How many cases of 8 boxes , plus extra boxes does Jenny need to deliver ?",
+    "reference_answer": "3"
+  },
+  {
+    "idx": 132,
+    "question": "A vase can hold 6 flowers . If you had 7 carnations and 47 roses , how many vases would you need to hold the flowers ?",
+    "reference_answer": "9"
+  },
+  {
+    "idx": 246,
+    "question": "Tim had 50 cents . He paid 45 cents for a candy bar . How much change will he get ?",
+    "reference_answer": "5"
+  },
+  {
+    "idx": 197,
+    "question": "It took Katherine 3 hours to run to Louis 's house at 8 miles per hour . How far is it between Katherine 's house and Louis 's house ?",
+    "reference_answer": "24"
+  },
+  {
+    "idx": 252,
+    "question": "In Shannon 's apartment complex , 0.17 the apartments are one - bedroom apartments and 0.33 are two - bedroom apartments . What fraction of the apartments are either 1 - or two - bedroom apartments ?",
+    "reference_answer": "0.5"
+  },
+  {
+    "idx": 30,
+    "question": "Cody is 14 years old . His grandmother is 6 times as old as he is . How old is Cody ’ s grandmother ?",
+    "reference_answer": "84"
+  },
+  {
+    "idx": 148,
+    "question": "There are 96 cupcakes for 8 children to share . How much will each person get if they share the cupcakes equally ?",
+    "reference_answer": "12"
+  },
+  {
+    "idx": 175,
+    "question": "Lukas averages 12 points per game in basketball . How many points would he score in 5 games ?",
+    "reference_answer": "60"
+  },
+  {
+    "idx": 134,
+    "question": "Kelly bought 0.1 pounds of peanuts and 0.4 pounds of raisins . How many pounds of snacks did she buy in all ?",
+    "reference_answer": "0.5"
+  },
+  {
+    "idx": 89,
+    "question": "Ron weighed 2 colored metal balls during a science class . The blue ball weighed 6 pounds and the brown ball weighed 3.12 pounds . If Ron places both balls on the scale at the same time , what will the scale read ?",
+    "reference_answer": "9.12"
+  },
+  {
+    "idx": 51,
+    "question": "Bryan took a look at his books as well . If Bryan has 56 books in each of his 9 bookshelves , how many books does he have in total ?",
+    "reference_answer": "504"
+  },
+  {
+    "idx": 34,
+    "question": "Roger is at the library helping put away books . There are 14 book to put away total but a librarian takes 2 of them and leaves Roger with the rest . If he can fit 3 books on a shelf , how many shelves will he need ?",
+    "reference_answer": "4"
+  },
+  {
+    "idx": 81,
+    "question": "There are 7 students in the class and 42 apples . If the apples are divided equally among the students , how many does each student get ?",
+    "reference_answer": "6"
+  },
+  {
+    "idx": 248,
+    "question": "Evelyn starts with 76 Skittles . She shares 72 with Christine . How many Skittles does Evelyn end with ?",
+    "reference_answer": "4"
+  },
+  {
+    "idx": 107,
+    "question": "Mrs. Sheridan has 11 cats . How many more cats does Mrs. Sheridan need to have 43 cats ?",
+    "reference_answer": "32"
+  },
+  {
+    "idx": 273,
+    "question": "There are 35 bottle caps in Beverly 's bottle cap collection . If the bottle caps are organized into 7 groups , how big is each group ?",
+    "reference_answer": "5"
+  },
+  {
+    "idx": 26,
+    "question": "For a birthday party Tom bought 4 regular sodas and 52 diet sodas . If his fridge would only hold 7 on each shelf , how many shelves would he fill up ?",
+    "reference_answer": "8"
+  },
+  {
+    "idx": 116,
+    "question": "Craig starts with 5 Skittles . 2 are eaten by a hippopotamus . How many Skittles does Craig end with ?",
+    "reference_answer": "3"
+  },
+  {
+    "idx": 260,
+    "question": "Paul had 42 strawberries in his basket . He picked 78 more strawberries . How many strawberries did he have then ?",
+    "reference_answer": "120"
+  },
+  {
+    "idx": 342,
+    "question": "A new building needed 14 windows . The builder had already installed 8 of them . If it takes 8 hours to install each window , how long will it take him to install the rest ?",
+    "reference_answer": "48"
+  },
+  {
+    "idx": 208,
+    "question": "Tom was at the beach for 5 days and found 7 seashells every day . How many seashells did Tom find during the beach trip ?",
+    "reference_answer": "35"
+  },
+  {
+    "idx": 326,
+    "question": "Mike is at the library helping put away books . There are 82 book to put away total but a librarian takes 10 of them and leaves Mike with the rest . If he can fit 9 books on a shelf , how many shelves will he need ?",
+    "reference_answer": "8"
+  },
+  {
+    "idx": 336,
+    "question": "A treasure hunter discovered a buried treasure chest filled with a total of 5155 gems . 45 of the gems were diamonds , and the rest were rubies . How many of the gems were rubies ?",
+    "reference_answer": "5110"
+  }
+]

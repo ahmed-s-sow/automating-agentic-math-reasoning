@@ -1,0 +1,502 @@
+[
+  {
+    "idx": 267,
+    "question": "Let a = -0.922 + -0.078. What is the closest to 10 in 1/3, 0.4, a?",
+    "reference_answer": "0.4"
+  },
+  {
+    "idx": 987,
+    "question": "Calculate (-9 - -23) + (-8 - -29 - 5) + -7.",
+    "reference_answer": "23"
+  },
+  {
+    "idx": 874,
+    "question": "Solve -5 = -42649*v + 42650*v - 4*n + 3, 4*n - 24 = -3*v for v.",
+    "reference_answer": "4"
+  },
+  {
+    "idx": 153,
+    "question": "What is the hundred millions digit of 1880250616?",
+    "reference_answer": "8"
+  },
+  {
+    "idx": 802,
+    "question": "Solve 171*t + 5375 = -170*t + 260 for t.",
+    "reference_answer": "-15"
+  },
+  {
+    "idx": 527,
+    "question": "Solve -93*h + 593 + 810 = -717 - 484 for h.",
+    "reference_answer": "28"
+  },
+  {
+    "idx": 197,
+    "question": "Let u(d) = -d**3 - 12*d**2 + d + 12. Calculate u(-12).",
+    "reference_answer": "0"
+  },
+  {
+    "idx": 383,
+    "question": "What is the nearest to -6/5 in -0.5, -5, 0.3, -115?",
+    "reference_answer": "-0.5"
+  },
+  {
+    "idx": 386,
+    "question": "Let b(p) = p**2 - 22865*p - 182986. Give b(-8).",
+    "reference_answer": "-2"
+  },
+  {
+    "idx": 923,
+    "question": "45 divided by -2",
+    "reference_answer": "-22.5"
+  },
+  {
+    "idx": 370,
+    "question": "Solve 17146 + 15629 = -12*l + 33975 for l.",
+    "reference_answer": "100"
+  },
+  {
+    "idx": 193,
+    "question": "Let d = -3.37 + 3.36. Which is smaller: d or -1/2?",
+    "reference_answer": "-0.5"
+  },
+  {
+    "idx": 413,
+    "question": "Which is the fourth biggest value?  (a) 74  (b) -2  (c) -0.2  (d) -2/13  (e) -2/1417",
+    "reference_answer": "-0.2"
+  },
+  {
+    "idx": 933,
+    "question": "Calculate the remainder when 34311 is divided by 138.",
+    "reference_answer": "87"
+  },
+  {
+    "idx": 535,
+    "question": "What is the smallest value in -0.24, 85, 4?",
+    "reference_answer": "-0.24"
+  },
+  {
+    "idx": 34,
+    "question": "What is (78/104)/(3/(-11))?",
+    "reference_answer": "-2.75"
+  },
+  {
+    "idx": 360,
+    "question": "Suppose 40*k - 36*k = 32. Find the third derivative of k*g + 4*g**2 - 18*g + 10*g - 2*g**4 wrt g.",
+    "reference_answer": "-48*g"
+  },
+  {
+    "idx": 709,
+    "question": "What is the value of (-31500)/225*(-6)/(-63)*-1*(-18)/(-6)?",
+    "reference_answer": "40.0"
+  },
+  {
+    "idx": 217,
+    "question": "Let o(n) = -n**3 + 2*n**2. Let c be o(1). Let d be 2 - (c - (0 - -2)). Solve d + 2 = -m for m.",
+    "reference_answer": "-5"
+  },
+  {
+    "idx": 14,
+    "question": "Let q = -2 + 10. Suppose 4*l - q - 6 = -b, -5*l + 130 = 5*b. What is the units digit of b?",
+    "reference_answer": "0"
+  },
+  {
+    "idx": 825,
+    "question": "Let y(k) be the second derivative of k**5/20 - 5*k**4/12 - 7*k**3/3 - 5*k**2 + 3*k + 63. Determine y(7).",
+    "reference_answer": "-10"
+  },
+  {
+    "idx": 300,
+    "question": "Let l(b) be the second derivative of b**4/12 + 7*b**3/6 + 7*b**2 - 7*b. Let r be l(-5). Solve -y + 6 = -r*g + 8*g, 3*y - 5 = g for y.",
+    "reference_answer": "2"
+  },
+  {
+    "idx": 43,
+    "question": "Let v = -9 - -14. Suppose -m - 7*p + 2*p = v, -10 = 5*p. Suppose 3*y = 5*a - 9, a = -3*y + 14 - m. Calculate the greatest common factor of 27 and a.",
+    "reference_answer": "3"
+  },
+  {
+    "idx": 519,
+    "question": "Suppose -4*i = -3*i - 3. Suppose i*m = 2*c - 63, 0 = -5*c + m - 5*m + 146. Calculate the greatest common factor of c and 20.",
+    "reference_answer": "10"
+  },
+  {
+    "idx": 609,
+    "question": "Evaluate 11 - ((38 - 28) + 20 + -9).",
+    "reference_answer": "-10"
+  },
+  {
+    "idx": 608,
+    "question": "Evaluate (-15 - 0) + 32 + -8.",
+    "reference_answer": "9"
+  },
+  {
+    "idx": 842,
+    "question": "What is the cube root of 8719 to the nearest integer?",
+    "reference_answer": "21"
+  },
+  {
+    "idx": 861,
+    "question": "Solve -5*r = -x - 16, r = 23*x - 16*x - 6*x + 4 for r.",
+    "reference_answer": "3"
+  },
+  {
+    "idx": 262,
+    "question": "What is the thousands digit of 5468597?",
+    "reference_answer": "8"
+  },
+  {
+    "idx": 82,
+    "question": "Suppose 0 = 2*j - 3*j. Suppose -3*l + 3 + 6 = j. Suppose f = l + 10. What is the greatest common factor of f and 104?",
+    "reference_answer": "13"
+  },
+  {
+    "idx": 109,
+    "question": "Suppose -27223 = 63*n - 82842 - 162172. What are the prime factors of n?",
+    "reference_answer": "[3457]"
+  },
+  {
+    "idx": 646,
+    "question": "Let n(j) = -1 - 22*j**3 + 6*j**2 + 21*j**3 - 4*j - j. Let z be n(5). What is the units digit of 2 - 0 - (-4 - z)?",
+    "reference_answer": "5"
+  },
+  {
+    "idx": 831,
+    "question": "Suppose 2*g + 2*t - 8 = 0, 4*g + 5*t - 2 - 13 = 0. Suppose 0 = g*s - 0*s. Solve s = 5*z - 11 - 9 for z.",
+    "reference_answer": "4"
+  },
+  {
+    "idx": 848,
+    "question": "What is the closest to -1 in -3/4, -164/19, -3, -1/5, 5?",
+    "reference_answer": "-0.75"
+  },
+  {
+    "idx": 435,
+    "question": "What is (-2 - 22) + 34 + 18 + -8 + -35?",
+    "reference_answer": "-15"
+  },
+  {
+    "idx": 264,
+    "question": "Let j = -70 - -87. Suppose 5*z + 1122 = 11*z. What is the greatest common factor of z and j?",
+    "reference_answer": "17"
+  },
+  {
+    "idx": 918,
+    "question": "What is the millions digit of 6778699?",
+    "reference_answer": "6"
+  },
+  {
+    "idx": 389,
+    "question": "Let m = 7 + -3. Let r = 4.99 - -0.01. Let x = r + -10. Which is the nearest to 2/3?  (a) -0.3  (b) x  (c) m",
+    "reference_answer": "-0.3"
+  },
+  {
+    "idx": 566,
+    "question": "Let i(o) = -13*o**2 + o - 4. Let c(d) = 13*d**2 - d + 5. Let h(s) = -3*c(s) - 4*i(s). Let m be h(2). What is the greatest common divisor of m and 17?",
+    "reference_answer": "17"
+  },
+  {
+    "idx": 854,
+    "question": "Let x(c) = -6*c**3 - 2*c**2 - c + 5. Determine x(2).",
+    "reference_answer": "-53"
+  },
+  {
+    "idx": 494,
+    "question": "5429 + -5413 + (-2 - 35)",
+    "reference_answer": "-21"
+  },
+  {
+    "idx": 975,
+    "question": "40 times 5",
+    "reference_answer": "200"
+  },
+  {
+    "idx": 727,
+    "question": "Let r(u) = -u**2 - 6*u - 4. Let j be (-4)/6*(-18)/(-4). Let z be r(j). List the prime factors of ((-30)/z)/((-3)/8).",
+    "reference_answer": "[2]"
+  },
+  {
+    "idx": 614,
+    "question": "What is the ten thousands digit of 14015354?",
+    "reference_answer": "1"
+  },
+  {
+    "idx": 426,
+    "question": "Let c(h) = 1 - h. Let d(n) be the third derivative of -n**5/10 - 2*n**4/3 + n**3 - 19*n**2. Let p(o) = 6*c(o) - d(o). Find the second derivative of p(f) wrt f.",
+    "reference_answer": "12"
+  },
+  {
+    "idx": 562,
+    "question": "What is the hundreds digit of 13451?",
+    "reference_answer": "4"
+  },
+  {
+    "idx": 6,
+    "question": "Solve -2*d - 7 = -3*i, -4*i + 13 = 15*d - 2*d - 12*d for i.",
+    "reference_answer": "3"
+  },
+  {
+    "idx": 634,
+    "question": "Solve 0 = -733*a - 9666 + 48515 for a.",
+    "reference_answer": "53"
+  },
+  {
+    "idx": 544,
+    "question": "Let t = 130.0148 + -0.0148. Let f = 132 - t. Which is smaller: f or 182?",
+    "reference_answer": "2.0"
+  },
+  {
+    "idx": 93,
+    "question": "Which is greater: -993 or -990?",
+    "reference_answer": "-990"
+  },
+  {
+    "idx": 430,
+    "question": "Calculate the remainder when 5179 is divided by 49.",
+    "reference_answer": "34"
+  },
+  {
+    "idx": 736,
+    "question": "Calculate -67 + 67 - (-3 - (0 + -5)).",
+    "reference_answer": "-2"
+  },
+  {
+    "idx": 96,
+    "question": "What is the remainder when 558 is divided by 158?",
+    "reference_answer": "84"
+  },
+  {
+    "idx": 187,
+    "question": "What is the units digit of 1777?",
+    "reference_answer": "7"
+  },
+  {
+    "idx": 125,
+    "question": "Let t(w) = 3*w**2 - 23*w + 9. Let p be t(12). Let m = 251 - p. What is the remainder when m is divided by 23?",
+    "reference_answer": "17"
+  },
+  {
+    "idx": 928,
+    "question": "Calculate the remainder when 152131 is divided by 911.",
+    "reference_answer": "905"
+  },
+  {
+    "idx": 632,
+    "question": "Let t(n) = n**2 - 2*n - 11. What is the remainder when t(-6) is divided by 10?",
+    "reference_answer": "7"
+  },
+  {
+    "idx": 274,
+    "question": "Let o(i) = -3*i**2 - 2. Let d be o(3). Let l = d + 34. Let b(m) = -m**3 + 5*m**2 + 2*m. What is b(l)?",
+    "reference_answer": "10"
+  },
+  {
+    "idx": 214,
+    "question": "Calculate ((-11264)/(-132))/16*(9/(-2))/3.",
+    "reference_answer": "-8.0"
+  },
+  {
+    "idx": 805,
+    "question": "What is the greatest common factor of 191217 and 897?",
+    "reference_answer": "39"
+  },
+  {
+    "idx": 752,
+    "question": "Calculate the highest common factor of 19120 and 1673.",
+    "reference_answer": "239"
+  },
+  {
+    "idx": 454,
+    "question": "What is the greatest common factor of 41436 and 184068?",
+    "reference_answer": "36"
+  },
+  {
+    "idx": 72,
+    "question": "Which is the smallest value?  (a) 2/3  (b) 3/5  (c) 27/8  (d) 0.4  (e) -6",
+    "reference_answer": "-6"
+  },
+  {
+    "idx": 721,
+    "question": "Let a(i) = 7*i**2 + 4*i + 2. What is the remainder when a(-3) is divided by 18?",
+    "reference_answer": "17"
+  },
+  {
+    "idx": 517,
+    "question": "Let q = 0.622 - 1.622. Which is the nearest to 0.1?  (a) -0.5  (b) 3  (c) q  (d) -4",
+    "reference_answer": "-0.5"
+  },
+  {
+    "idx": 872,
+    "question": "Suppose -2*r + 2*c + 16 = -0*r, 2*c = -r - 1. Solve -4*u + 3*x - r*x - 24 = 0, -5*u + 3*x - 19 = 0 for u.",
+    "reference_answer": "-5"
+  },
+  {
+    "idx": 289,
+    "question": "Let c = -11 + 22. Suppose 19*q - 8 = 258. Suppose 3*k = 9 + 6. Solve -q - c = -k*i for i.",
+    "reference_answer": "5"
+  },
+  {
+    "idx": 514,
+    "question": "Calculate the remainder when 80904 is divided by 26788.",
+    "reference_answer": "540"
+  },
+  {
+    "idx": 200,
+    "question": "Let t(q) be the third derivative of -q**5/20 + q**4/12 + q**3/6 + 9*q**2. What is t(-1)?",
+    "reference_answer": "-4"
+  },
+  {
+    "idx": 205,
+    "question": "What is the cube root of 2631015 to the nearest integer?",
+    "reference_answer": "138"
+  },
+  {
+    "idx": 318,
+    "question": "What is the value of (-50)/8 + (-238)/(-272)*8?",
+    "reference_answer": "0.75"
+  },
+  {
+    "idx": 46,
+    "question": "What is the closest to 40 in 25.81, 5, -1/8?",
+    "reference_answer": "25.81"
+  },
+  {
+    "idx": 934,
+    "question": "What is the value of (80/(-360))/((-24)/(-756))?",
+    "reference_answer": "-7.0"
+  },
+  {
+    "idx": 529,
+    "question": "Solve -284*r + 560*r - 241*r - 176*r = 14100 for r.",
+    "reference_answer": "-100"
+  },
+  {
+    "idx": 771,
+    "question": "Which is bigger: 859 or -1.437?",
+    "reference_answer": "859"
+  },
+  {
+    "idx": 845,
+    "question": "Which is the smallest value?  (a) 0.2  (b) -1812  (c) -2/3",
+    "reference_answer": "-1812"
+  },
+  {
+    "idx": 615,
+    "question": "Let s = -183 - -116. Let p = s - -508. Find the third derivative of -441*i + p*i - 12*i**3 - 6*i**2 wrt i.",
+    "reference_answer": "-72"
+  },
+  {
+    "idx": 204,
+    "question": "Which is the biggest value?  (a) 0.2  (b) 2  (c) -3  (d) 2.3",
+    "reference_answer": "2.3"
+  },
+  {
+    "idx": 866,
+    "question": "Let b(h) = h**3 - 3*h**2 - 44*h - 49. What is the tens digit of b(11)?",
+    "reference_answer": "3"
+  },
+  {
+    "idx": 800,
+    "question": "What is the value of 24/12*((-160)/(-10))/(-2)?",
+    "reference_answer": "-16.0"
+  },
+  {
+    "idx": 528,
+    "question": "What is -8 + (-8 - (-16 - -17))?",
+    "reference_answer": "-17"
+  },
+  {
+    "idx": 336,
+    "question": "Let f(a) = a**2 + 49*a - 766. Give f(-56).",
+    "reference_answer": "-374"
+  },
+  {
+    "idx": 598,
+    "question": "What is the fourth smallest value in -5, 0.2, 93/5, 3, 2/7, -17, -0.07?",
+    "reference_answer": "0.2"
+  },
+  {
+    "idx": 542,
+    "question": "Which is smaller: -19342 or -19243?",
+    "reference_answer": "-19342"
+  },
+  {
+    "idx": 716,
+    "question": "Solve 0 = 8*w + 4*u - 176, -16*u + 12*u + 168 = 73*w - 69*w for w.",
+    "reference_answer": "2"
+  },
+  {
+    "idx": 443,
+    "question": "What is the third root of 30282 to the nearest integer?",
+    "reference_answer": "31"
+  },
+  {
+    "idx": 876,
+    "question": "Which is the biggest value?  (a) -0.3  (b) 1  (c) -1919/16  (d) -1",
+    "reference_answer": "1"
+  },
+  {
+    "idx": 937,
+    "question": "Let i(d) = 3*d**2 + 38*d - 14. Calculate the remainder when i(-14) is divided by 30.",
+    "reference_answer": "12"
+  },
+  {
+    "idx": 905,
+    "question": "Solve 6*s - 66456 = -66420 for s.",
+    "reference_answer": "6"
+  },
+  {
+    "idx": 846,
+    "question": "-6 + (25 + -7 - -6)",
+    "reference_answer": "18"
+  },
+  {
+    "idx": 808,
+    "question": "Which is the closest to 3?  (a) -4  (b) -15  (c) 0.2  (d) 300  (e) -2",
+    "reference_answer": "0.2"
+  },
+  {
+    "idx": 479,
+    "question": "What is 378069438 to the power of 1/7, to the nearest integer?",
+    "reference_answer": "17"
+  },
+  {
+    "idx": 25,
+    "question": "Let d = -0.9 + 0.5. Let l = -0.25 + -0.75. Which is the second smallest value?  (a) l  (b) d  (c) -0.5",
+    "reference_answer": "-0.5"
+  },
+  {
+    "idx": 560,
+    "question": "What is the nearest to -0.1 in 654, 751, 1/2?",
+    "reference_answer": "0.5"
+  },
+  {
+    "idx": 361,
+    "question": "(-3 + 5)*(-6)/(-30)*10/(-4)",
+    "reference_answer": "-1.0"
+  },
+  {
+    "idx": 190,
+    "question": "What is the highest common divisor of 10573 and 2533543?",
+    "reference_answer": "97"
+  },
+  {
+    "idx": 66,
+    "question": "What is 86003450 to the power of 1/4, to the nearest integer?",
+    "reference_answer": "96"
+  },
+  {
+    "idx": 88,
+    "question": "Suppose -4*x = -5*p - 143 - 165, 0 = -2*x - 2*p + 136. Calculate the greatest common divisor of x and 9.",
+    "reference_answer": "9"
+  },
+  {
+    "idx": 1,
+    "question": "Let h be ((-8)/(-3))/((-10)/(-15)). Let w be (0 + -2)/2 - -4. Suppose 4*y = 5*s + 84 - 33, -w*y + h*s = -39. List the prime factors of y.",
+    "reference_answer": "[3]"
+  },
+  {
+    "idx": 725,
+    "question": "Let v = 158 + -54. Let m = v + -58. Suppose -32 = -2*i - 4*h, 0*i - 4*i + m = -h. What is the tens digit of i?",
+    "reference_answer": "1"
+  }
+]

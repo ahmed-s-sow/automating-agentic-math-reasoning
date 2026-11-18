@@ -1,0 +1,12 @@
+{
+  "meta_agent": "Qwen/Qwen2.5-7B-Instruct", "meta_quant": "nf4-4bit", "meta_max_new": 900, "batch_meta": 4,
+  "solver": "deepseek-ai/deepseek-math-7b-instruct", "critic": "Qwen/Qwen2.5-Math-PRM-7B", "transformers": "4.46.3",
+  "theta": 0.3, "K": 4, "temp": 0.7, "top_p": 0.95,
+  "max_new_text_greedy": 2048, "max_new_code_greedy": 800,
+  "max_new_text_sampled": 1200, "max_new_code_sampled": 600,
+  "batch_greedy": 4, "ppb_sampled": {"text": 2, "code": 4}, "seed0": 15000, "prm_max_tok": 3800, "max_steps": 40,
+  "share_below": 0.6, "n_new": {"text": 2, "code": 2},
+  "pool_order": ["T0", "C0", "C1", "T1", "C2", "T2", "C3", "T3", "C4", "T4"],
+  "selector": "weighted_vote_prm_min", "matcher": "v2.0",
+  "system": "meta-prompting complet : M1 (routage) + M2 (briefing initial) + M3 (arbitrage si consensus < 0,6)"
+}

@@ -1,0 +1,602 @@
+[
+  {
+    "idx": "nluds-2292",
+    "question": "Peter has 54 tickets and 4 pencils. If he shares the tickets among 9 friends, how many tickets does each friend get?",
+    "reference_answer": "6",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-1055",
+    "question": "Last year, Jared used 8 bottles of shampoo and 10 bottles of conditioner. His sister, Cora, used 4 bottles of shampoo and 5 bottles of conditioner. Who used a higher ratio of shampoo to conditioner last year?",
+    "reference_answer": "They are equal",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-0274",
+    "question": "It's getting dark so he decided to take one last stop. He took a cab to the Metropolitan Museum of Art. If he saw 465 pieces of Asian art and 527 pieces of Egyptian art, how many pieces of art did he see?",
+    "reference_answer": "992",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-0555",
+    "question": "I see 349 frogs. How many legs do they have?",
+    "reference_answer": "1396",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-1166",
+    "question": "In Mr. Hoover's History class, 20 of the students received A's and 16 received B's. In his Social Studies class, 13 of the students got A's and 10 got B's. In which class did Mr. Hoover give out a lower ratio of A's to B's?",
+    "reference_answer": "History",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-1789",
+    "question": "Jerry had to sell boxes of candy. He started out with 10 boxes and then sold 5. How many boxes did he have left?",
+    "reference_answer": "5",
+    "grade": "4"
+  },
+  {
+    "idx": "nluds-1974",
+    "question": "Henry was playing tic-tac-toe. He won 2 times, lost 2 times and it was a draw 10 times. How many times did Henry play?",
+    "reference_answer": "14",
+    "grade": "1"
+  },
+  {
+    "idx": "nluds-1140",
+    "question": "22 students are going on a field trip and 18 students are staying at school. What is the ratio of the number of students who are going on the field trip to the number of students who are staying at school?",
+    "reference_answer": "11",
+    "grade": "5"
+  },
+  {
+    "idx": "nluds-1977",
+    "question": "At the bank, a customer turned in 2 dimes, 2 nickels and 7 quarters. What is the total number of coins the customer turned in?",
+    "reference_answer": "11",
+    "grade": "1"
+  },
+  {
+    "idx": "nluds-0994",
+    "question": "The ski resort reported 65 inches of snow in January. They measured 18 inches of snow during the first week. They measured 25 inches of snow the second week. How much snow did they get the rest of the month?",
+    "reference_answer": "22",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-0823",
+    "question": "A school buys 1,093 chairs. If it wants to distribute them equally into 35 classrooms, how many more chairs should be purchased?",
+    "reference_answer": "27",
+    "grade": "4"
+  },
+  {
+    "idx": "nluds-1210",
+    "question": "For a dinner party, Abraham is creating individual servings of starters. He has 9 carrot sticks and 18 celery sticks. If he wants each serving to be identical, with no food left over, what is the greatest number of servings Abraham can create?",
+    "reference_answer": "9",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-1636",
+    "question": "A window had a length of 6 feet and a width of 10 feet. What is the area of the window?",
+    "reference_answer": "60",
+    "grade": "4"
+  },
+  {
+    "idx": "nluds-2010",
+    "question": "The school cafeteria ordered 25 red apples and 17 green apples for students lunches. But, if only 10 students wanted fruit, how many extra did the cafeteria end up with?",
+    "reference_answer": "32",
+    "grade": "2"
+  },
+  {
+    "idx": "nluds-1941",
+    "question": "Janet had eighty-five paper clips on the desk when she woke up in the morning. Before going to bed, she found there were twenty-six left. How many paper clips did she use today?",
+    "reference_answer": "59",
+    "grade": "2"
+  },
+  {
+    "idx": "nluds-2095",
+    "question": "Edward earned 8 dollars for every lawn he mowed. If he mowed 5 lawns and he already had 7 dollars saved up, how much money does he have total?",
+    "reference_answer": "47",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-0866",
+    "question": "When Jose rode on a bus, he noticed some people sitting. At the next bus stop, 5 people got on and 2 people got off. Two stops later, 7 people got on 15 people got off the bus at the terminal station. How many people were in the bus when Jose got on the bus?",
+    "reference_answer": "5",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-0714",
+    "question": "A restaurant has 94 pieces of cutlery. 38 are forks, 27 are knives, and the rest are spoons. How many spoons are there?",
+    "reference_answer": "29",
+    "grade": "2"
+  },
+  {
+    "idx": "nluds-1779",
+    "question": "There are 13 different books in the 'Crazy Silly School' series. If you read 9 of the books, how many more do you still have to read?",
+    "reference_answer": "4",
+    "grade": "4"
+  },
+  {
+    "idx": "nluds-0913",
+    "question": "Evan delivers packages in a building. He started on the first floor and went up 7 floors. He went down 3 floors and then up 16 floors. Then he was only 2 floors away from the top of the building. How many floors are in the building altogether?",
+    "reference_answer": "23",
+    "grade": "4"
+  },
+  {
+    "idx": "nluds-0955",
+    "question": "Diane wants to buy a package of cookies. The cookies cost 65 cents. Diane has 27 cents. How much more money does she need?",
+    "reference_answer": "38",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-2106",
+    "question": "A florist needed to use 2 pounds of fertilizer for 9 days and then on the final day use the normal amount plus another 4 pounds. How many pounds of fertilizer will she use all together?",
+    "reference_answer": "22",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-1225",
+    "question": "One day, Trent and his friends had lunch while sitting at tables of 2. Another day, they had lunch at tables of 8. What is the smallest number of people that could be in the group?",
+    "reference_answer": "8",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-2151",
+    "question": "A pet store had six kittens. If they got another three kittens, how many would they have total?",
+    "reference_answer": "9",
+    "grade": "1"
+  },
+  {
+    "idx": "nluds-1698",
+    "question": "An ice company charged $1.46 for 2 bags of ice. If a convenience store bought 4 bags of ice, how much would it have cost them?",
+    "reference_answer": "2.92",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-1726",
+    "question": "Cody had nine old video games he wanted to get rid of. If he gave his friend four of the games, how many does he still have?",
+    "reference_answer": "5",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-0937",
+    "question": "Dora is having her tenth birthday party next Saurday. She invited 64 people. Her mom ordered 36 sandwiches. 16 people can not come to the party. How many people will be at Dora's party?",
+    "reference_answer": "48",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-1538",
+    "question": "Tom has to sell eight hundred forty-nine chocolate bars to win a trip. If each box contains five chocolate bars, how many boxes will he need to sell to win the trip?",
+    "reference_answer": "170",
+    "grade": "4"
+  },
+  {
+    "idx": "nluds-1362",
+    "question": "Last week Howard had 26 dollars. He washed windows over the weekend and now has 52 dollars. How much money did he make washing windows?",
+    "reference_answer": "26",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-0026",
+    "question": "1 lonely pigeons was eating breadcrumbs. Another pigeon came to eat breadcrumbs, too. How many pigeons are eating breadcrumbs now?",
+    "reference_answer": "2",
+    "grade": "1"
+  },
+  {
+    "idx": "nluds-1122",
+    "question": "Chef Pillsbury's secret recipe requires 7 eggs for every 2 cups of flour. How many eggs will he need if he uses 8 cups of flour?",
+    "reference_answer": "28",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-1101",
+    "question": "James has 14,500 g of sand in his sandbox. He brings home another 7,400 g of sand from the beach to add to his sandbox. How many kilograms of sand does James have in his sandbox now?",
+    "reference_answer": "21.9",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-0585",
+    "question": "Warren has 252 guests coming to his party. Each table will hold 4 guests. How many tables will he need?",
+    "reference_answer": "63",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-1973",
+    "question": "A chef was making soups. She made 2 bowls of chicken soup, 2 bowls of mushroom soup and 7 bowls of tomato soup. How many bowls of soup did she make total?",
+    "reference_answer": "11",
+    "grade": "1"
+  },
+  {
+    "idx": "nluds-2069",
+    "question": "Morris observed two types of birds traveling: ducks and cranes. While the ducks traveled in flocks of 13, the cranes traveled in flocks of 17. If Morris observed the same total number of ducks and cranes, what is the smallest number of ducks that he could have observed?",
+    "reference_answer": "221",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-2185",
+    "question": "A store had 40 oranges in a bin. If they threw away 25 of the old ones and put 21 new ones in the bin, how many would be in the bin?",
+    "reference_answer": "36",
+    "grade": "2"
+  },
+  {
+    "idx": "nluds-2200",
+    "question": "For homework Megan had thirty-six math problems and twenty-eight spelling problems. If she can finish eight problems in an hour, how long will it take her to finish all the problems?",
+    "reference_answer": "8",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-1824",
+    "question": "Paige's dresser drawers could hold 2 pieces of clothing each. If she had 4 drawers, how many pieces of clothing could it hold?",
+    "reference_answer": "8",
+    "grade": "4"
+  },
+  {
+    "idx": "nluds-1889",
+    "question": "The host prepared nineteen cakes for the party. After the party he had nine left. How many cakes did people eat in the party?",
+    "reference_answer": "10",
+    "grade": "1"
+  },
+  {
+    "idx": "nluds-0590",
+    "question": "There are 96 cupcakes for 8 children to share. How much will each person get if they share the cupcakes equally?",
+    "reference_answer": "12",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-1886",
+    "question": "A clown had sixteen balloons. He gave four away at a party. How many balloons does he still have?",
+    "reference_answer": "12",
+    "grade": "1"
+  },
+  {
+    "idx": "nluds-1577",
+    "question": "There are two hundred eighty-seven people attending a luncheon. If a table can hold nine people, how many tables do they need?",
+    "reference_answer": "32",
+    "grade": "4"
+  },
+  {
+    "idx": "nluds-2068",
+    "question": "A bell rings every 12 seconds. A second bell rings every 15 seconds. If both the bells ring at the same time at 6 p.m., at what time will they both ring together at the same time?",
+    "reference_answer": "6",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-1251",
+    "question": "Audrey has 26 peaches. Paul has 48 peaches. What's the difference of the number of Audrey's peaches and Paul's peaches?",
+    "reference_answer": "22",
+    "grade": "1"
+  },
+  {
+    "idx": "nluds-1921",
+    "question": "A museum had ninety-eight paintings. After they got rid of some, they had ninety-five left. How many paintings did they get rid of?",
+    "reference_answer": "3",
+    "grade": "2"
+  },
+  {
+    "idx": "nluds-0538",
+    "question": "Each day you put a bag of garbage that weighs 55 pounds in the dumpster. How many pounds of garbage will you put in the dumpster in 4 weeks?",
+    "reference_answer": "1540",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-0482",
+    "question": "Betty also bought 140 shiny blue round stones. If 14 pieces of this stone is in each bracelet, how many bracelets of blue shiny round stones will there be?",
+    "reference_answer": "10",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-0121",
+    "question": "Brian has 39 pencils. He gives 18 pencils to a friend. He buys 22 more pencils. How many pencils does Brian have now?",
+    "reference_answer": "43",
+    "grade": "2"
+  },
+  {
+    "idx": "nluds-1907",
+    "question": "Adam had some quarters. He spent nine of them at the arcade and had seventy-nine left over. How many quarters did he have to start with?",
+    "reference_answer": "88",
+    "grade": "2"
+  },
+  {
+    "idx": "nluds-1524",
+    "question": "Frank has a round tablecloth with a diameter of 10 feet. What is the tablecloth's radius?",
+    "reference_answer": "5",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-0715",
+    "question": "Debby makes 67 pancakes. She adds blueberries to 20 of them and bananas to 24 of them. The rest are plain. How many plain pancakes are there?",
+    "reference_answer": "23",
+    "grade": "2"
+  },
+  {
+    "idx": "nluds-0550",
+    "question": "Chris gave his 35 friends 12 pieces of candy each. How many pieces of candy did Chris give his friends?",
+    "reference_answer": "420",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-1769",
+    "question": "At the school Halloween party 2 girls and 9 boys dressed as ghosts. How many people total dressed as a ghost?",
+    "reference_answer": "11",
+    "grade": "4"
+  },
+  {
+    "idx": "nluds-1360",
+    "question": "Last Thursday Drew had $30. Over the weekend he received some money for cutting the grass. He now has $61. How much money did he get paid for cutting the grass?",
+    "reference_answer": "31",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-1376",
+    "question": "Last week Fred had 46 dollars and Jason had 13 dollars. Fred washed cars over the weekend and now has 57 dollars. How much money did Fred make washing cars ?",
+    "reference_answer": "11",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-2202",
+    "question": "For Halloween Isabel received sixteen pieces of candy from neighbors and five pieces from her older sister. If she only ate three pieces a day, how long would the candy last her?",
+    "reference_answer": "7",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-2159",
+    "question": "Debby had twelve pounds of flour. If she bought another four pounds, how many pounds would she have total?",
+    "reference_answer": "16",
+    "grade": "1"
+  },
+  {
+    "idx": "nluds-1912",
+    "question": "Jerry had caught some butterflies. He let eleven go and now he has eighty-two left. How many did he originally have?",
+    "reference_answer": "93",
+    "grade": "2"
+  },
+  {
+    "idx": "nluds-1477",
+    "question": "Of 240 stamps that Harry and his sister collected, Harry collected 3 times as many as his sisters. How many did each collect?",
+    "reference_answer": "60",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-1215",
+    "question": "There are 40 girls and 32 boys who want to participate in 6th grade intramurals. If each team must have the same number of girls and the same number of boys, what is the greatest number of teams that can participate in intramurals?",
+    "reference_answer": "8",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-1193",
+    "question": "Jaden is putting together first-aid kits. He has 39 large bandages and 26 small bandages, and he wants each kit to be identical, with no bandages left over. What is the greatest number of first-aid kits Jaden could put together?",
+    "reference_answer": "13",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-1714",
+    "question": "A supermarket had bags of red grapes for $13.00 for 5. The also had bags of green grapes priced at $5.08 for 2. Which type of grape is most expensive?",
+    "reference_answer": "Red",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-0515",
+    "question": "Lex read another book with 240 pages. If he read the same number of pages for 12 days, how many pages did he read every day?",
+    "reference_answer": "20",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-1132",
+    "question": "Ted and David shared 24 stickers in the ratio 3:5. David used 8 of his stickers. What was the ratio of Ted's stickers to David's sticker's then?",
+    "reference_answer": "9",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-1111",
+    "question": "Time in the Philippines is one hour ahead of the time in Japan. Luz who is in Manila called up her friend who is in Japan at 12:55 am on 25 December 2014. What day and time was it in Japan?",
+    "reference_answer": "11",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-0738",
+    "question": "There are 83 trees in a park. 36 of them willows and the rest are oaks. How many more oaks than willows are there in the park?",
+    "reference_answer": "11",
+    "grade": "1"
+  },
+  {
+    "idx": "nluds-1582",
+    "question": "Edward had 763 baseball cards in 7 binders. If each binder has the same number of cards, how many cards are in each binder?",
+    "reference_answer": "109",
+    "grade": "4"
+  },
+  {
+    "idx": "nluds-1359",
+    "question": "If one round costs $80, how many rounds of golf can you play with $400?",
+    "reference_answer": "5",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-0381",
+    "question": "John is building a tree house to serve as his hideout whenever he wanted to spend some time alone with himself. The first thing he did is to gather some materials. For the pillars, he needs two sets of wood with different lengths. If the first set of wood is 4 feet long and the second set is 5 times longer than the first set, how long is the second set of wood?",
+    "reference_answer": "20",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-2146",
+    "question": "Gwen had ten fish and her sister had five fish. How many fish did they have total?",
+    "reference_answer": "15",
+    "grade": "1"
+  },
+  {
+    "idx": "nluds-1906",
+    "question": "Billy had seventy-four cherries. He ate seventy-two of them. How many cherries does Billy have left?",
+    "reference_answer": "2",
+    "grade": "2"
+  },
+  {
+    "idx": "nluds-1410",
+    "question": "Two years ago, a father was five times as old as his son. Two years later, his age will be 8 more than the age of the son. Find the present ages of father and son.",
+    "reference_answer": "12",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-0847",
+    "question": "Three carpenters are installing some doors for a building. Carpenter A installs a door every 40 min, Carpenter B installs a door every 1 h 20 min and Carpenter C installs a door every 1 h 40 min. If they start installing three doors at the same time at 9:15, at what time will they install doors at the same again?",
+    "reference_answer": "15",
+    "grade": "4"
+  },
+  {
+    "idx": "nluds-2061",
+    "question": "Martha is buying 18 packs of pencils and 14 packs of pens from the store. If Martha wishes to purchase the same number of pencils as pens, what is the smallest number of pens that she can buy?",
+    "reference_answer": "126",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-1500",
+    "question": "Mr. Johnson used 80 meters of fencing to enclose a rectangular garden. The length of the garden is 25 meters. How wide is the garden?",
+    "reference_answer": "15",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-1115",
+    "question": "Craig and Brian looked for seashells. For every 9 seashells Craig found, Brian found 7. Craig found 54 seashells. How many fewer seashells did Brian find than Craig?",
+    "reference_answer": "12",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-1634",
+    "question": "A video game map had a total area of 10 square meters. If the map was 5 meters long, how wide is it?",
+    "reference_answer": "2",
+    "grade": "4"
+  },
+  {
+    "idx": "nluds-1930",
+    "question": "Will was picking up sticks from his yard. He picked up thirty-eight but there were still sixty-one left. How many sticks were originally in the yard?",
+    "reference_answer": "99",
+    "grade": "2"
+  },
+  {
+    "idx": "nluds-1775",
+    "question": "Olivia's dad took her and some friends out to eat for her birthday. If each meal costs 7 dollars and her dad paid for 3 meals, how much did he spend?",
+    "reference_answer": "21",
+    "grade": "4"
+  },
+  {
+    "idx": "nluds-2150",
+    "question": "A store sold eight cold drinks and three hot drinks. How many drinks did they sell total?",
+    "reference_answer": "11",
+    "grade": "1"
+  },
+  {
+    "idx": "nluds-0479",
+    "question": "A large bag of balls was kept under Haley's bed. Her mom placed the balls in bags for children in foster homes. If every bag can contain 4 balls and Haley has 36 balls, how many bags will be used?",
+    "reference_answer": "9",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-0444",
+    "question": "The sanctuary also includes several swamp areas where most of the reptiles usually reside. If there are 4 swamps, each having 356 different reptiles, how many reptiles are living in the swamp areas?",
+    "reference_answer": "1424",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-0588",
+    "question": "Willy has 1400 crayons. Lucy has 290 crayons. How many more crayons does Willy have then Lucy?",
+    "reference_answer": "1110",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-0540",
+    "question": "This year on your 11th birthday your mother tells you that she is exactly 3 times as old as you are. How old is she?",
+    "reference_answer": "33",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-0851",
+    "question": "Diana bought 12 guavas and 16 apples. What is the ratio of guavas to apples?",
+    "reference_answer": "3",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-1455",
+    "question": "If 28 less than five times a certain number is 232. What is the number?",
+    "reference_answer": "52",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-1784",
+    "question": "For a potluck lunch Debby brought 10 bottles of soda. If everyone only drank 8 of the sodas, how many did she have to take back home?",
+    "reference_answer": "2",
+    "grade": "4"
+  },
+  {
+    "idx": "nluds-1857",
+    "question": "Megan had seventeen bottles of water. If she drank three of them, how many bottles would Megan have left?",
+    "reference_answer": "14",
+    "grade": "1"
+  },
+  {
+    "idx": "nluds-1227",
+    "question": "Packages of cheddar cheese come with 12 slices, while packages of Swiss cheese come with 28 slices. If Randy bought the same number of slices of each type of cheese, what is the smallest number of slices of each type that Randy could have bought?",
+    "reference_answer": "84",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-1828",
+    "question": "Haley's mom was buying extra school supplies for Haley and her sister. If she bought 2 reams of paper for Haley and 3 reams for her sister, how many did she buy total?",
+    "reference_answer": "5",
+    "grade": "4"
+  },
+  {
+    "idx": "nluds-1409",
+    "question": "A is two years older than B. A's father D is twice as old as A and B is twice old as his sister C. The ages of D and C differ by 40 years. Find the ages of A and B.",
+    "reference_answer": "26",
+    "grade": "6"
+  },
+  {
+    "idx": "nluds-0179",
+    "question": "Kim has 4 cousins. She wants to give each one 5 pieces of gum. How much gum will she need?",
+    "reference_answer": "20",
+    "grade": "2"
+  },
+  {
+    "idx": "nluds-0376",
+    "question": "Mona is having a party at her house to celebrate her birthday. She invited some friends and family. Mona prepared rainbow colored cupcakes for dessert. If she made 7 sets for each of the 7 colors of the rainbow and each set has 6 cupcakes, how many cupcakes did Mona prepare in total?",
+    "reference_answer": "42",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-0824",
+    "question": "Mindy's toothbrush is 17 centimeters long. Cesar's toothbrush is 1 centimeter longer than Mindy's. Whose toothbrush is longer?",
+    "reference_answer": "Cesar's toothbrush",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-0831",
+    "question": "Emily's bed is 200 cm long. Jimmy's bed is 20 cm longer than Emily's. Whose bed is longer?",
+    "reference_answer": "Jimmy",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-0084",
+    "question": "Isabella's hair is 18 cubes long. She gets hair extensions and it doubles her length. How much hair does she have now?",
+    "reference_answer": "36",
+    "grade": "2"
+  },
+  {
+    "idx": "nluds-0327",
+    "question": "Next on his checklist are wax glues to stick the feathers together. If the feathers require 469 g of wax and right now he just needs 257 g, how many grams of wax glue does he already have?",
+    "reference_answer": "212",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-0286",
+    "question": "Wendy is a very generous kid. Every time her parents buy her some stuff, she always gives some of it to her friends. For her birthday this year, she received a new set of shoes. She now has a total of 33 pairs of shoes. If she gave away 14 pairs of shoes to her friends, how many pairs of shoes were left to her?",
+    "reference_answer": "19",
+    "grade": "3"
+  },
+  {
+    "idx": "nluds-1802",
+    "question": "A group of 4 friends were playing video games. Later 3 more friends came over. How many people were there total?",
+    "reference_answer": "7",
+    "grade": "4"
+  },
+  {
+    "idx": "nluds-1403",
+    "question": "Sum of two numbers is 52. If one of the numbers is 10 more than the other, find the numbers.",
+    "reference_answer": "31",
+    "grade": "6"
+  }
+]

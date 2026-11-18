@@ -1,0 +1,502 @@
+[
+  {
+    "idx": "svamp__chal-268",
+    "question": "For the walls of the house he would use 12 large planks of wood and 17 small planks. If each large plank of wood needs 14 pieces of nails to be secured and each small plank needs 25 nails. How many planks does John need for the house wall?",
+    "reference_answer": 29.0
+  },
+  {
+    "idx": "svamp__chal-988",
+    "question": "Rachel picked 3 ripe apples from her tree. Now the tree has 2 ripe apples and 27 unripe apples. How many ripe apples did the tree have to begin with?",
+    "reference_answer": 5.0
+  },
+  {
+    "idx": "svamp__chal-875",
+    "question": "Lewis earns $ 21 every week during the 216 weeks of harvest. If he has to pay $ 702 tax, how much money will have at the end of the harvest season?",
+    "reference_answer": 3834.0
+  },
+  {
+    "idx": "svamp__chal-154",
+    "question": "Marco and his dad went strawberry picking. Together their strawberries weighed 4 pounds. Marco's strawberries weighed 19 pounds. How much more did his strawberries weigh than his dad's?",
+    "reference_answer": 34.0
+  },
+  {
+    "idx": "svamp__chal-803",
+    "question": "Allan brought 5 balloons to the park. If Jake brought 6 more balloons than the number of balloons that Allan brought, how many balloons did Jake bring to the park?",
+    "reference_answer": 11.0
+  },
+  {
+    "idx": "svamp__chal-528",
+    "question": "Luke played a trivia game and scored 154 points. If he gained the 11 points in each round, how many rounds did he play?",
+    "reference_answer": 14.0
+  },
+  {
+    "idx": "svamp__chal-198",
+    "question": "A grocery store had a total of 30 bottles of which 28 were bottles of regular soda and the rest were bottles of diet soda. How many bottles of diet soda did they have?",
+    "reference_answer": 2.0
+  },
+  {
+    "idx": "svamp__chal-384",
+    "question": "Paul got a box of 601 crayons and 406 erasers for his birthday. At the end of the school year he only had 336 crayons left while not having lost a single eraser. How many more erasers than crayons did he have left?",
+    "reference_answer": 70.0
+  },
+  {
+    "idx": "svamp__chal-387",
+    "question": "Emily is making bead necklaces for her 44 friends. She made 26 necklaces and each necklace takes 2 beads. How many beads did Emily have?",
+    "reference_answer": 52.0
+  },
+  {
+    "idx": "svamp__chal-924",
+    "question": "Jesse has 18 square feet of carpet. If her room is 4 feet long and 20 feet wide, how much more carpet does she need to cover the whole floor?",
+    "reference_answer": 62.0
+  },
+  {
+    "idx": "svamp__chal-371",
+    "question": "Julia played tag with 9 kids on monday, 7 kids on tuesday and 96 kids on wednesday. How many more kids did she play with on monday than on tuesday?",
+    "reference_answer": 2.0
+  },
+  {
+    "idx": "svamp__chal-194",
+    "question": "Last week Fred had 19 dollars and Jason had 16 dollars. They washed cars over the weekend and now Fred has 40 dollars and Jason has 69 dollars. How much money did Fred earn over the weekend?",
+    "reference_answer": 21.0
+  },
+  {
+    "idx": "svamp__chal-414",
+    "question": "Josh had 4 marbles in his collection. He lost 16 marbles and found 8 new ones. How many more marbles did he lose than those he found?",
+    "reference_answer": 8.0
+  },
+  {
+    "idx": "svamp__chal-934",
+    "question": "6 storks and 2 birds were sitting on the fence. 3 more birds came to join them. How many more storks than birds are sitting on the fence?",
+    "reference_answer": 1.0
+  },
+  {
+    "idx": "svamp__chal-536",
+    "question": "Next on his checklist is wax to stick the feathers together. If he currently has 11 g of wax and the feathers require a total of 492 g of wax, how many more grams of wax does he need?",
+    "reference_answer": 481.0
+  },
+  {
+    "idx": "svamp__chal-35",
+    "question": "Jack received 6 emails in the morning, 3 emails in the afternoon and some more in the evening. If he received a total of 10 emails in the day, how many emails did Jack receive in the afternoon?",
+    "reference_answer": 1.0
+  },
+  {
+    "idx": "svamp__chal-361",
+    "question": "Zachary did 51 push-ups and David did 44 push-ups in gym class today. How many more push-ups did Zachary do than David?",
+    "reference_answer": 7.0
+  },
+  {
+    "idx": "svamp__chal-710",
+    "question": "We ordered 9 pizzas. Each pizza has 10 slices. If there are 2 of us, how many slices of pizza does each of us get if distributed equally?",
+    "reference_answer": 45.0
+  },
+  {
+    "idx": "svamp__chal-218",
+    "question": "Adam could fit 8 action figures and 10 cabinets on each shelf in his room. His room has 4 shelves. How many total items could his shelves hold?",
+    "reference_answer": 72.0
+  },
+  {
+    "idx": "svamp__chal-15",
+    "question": "6 birds were sitting on the fence. 4 more birds and 8 more storks came to join them. How many birds are sitting on the fence?",
+    "reference_answer": 10.0
+  },
+  {
+    "idx": "svamp__chal-826",
+    "question": "There are 4 different books and 17 different movies in the ' crazy silly school ' series. If you read 19 of the books and watched 7 of the movies, how many more movies do you still have to watch?",
+    "reference_answer": 10.0
+  },
+  {
+    "idx": "svamp__chal-301",
+    "question": "Next on his checklist is wax to stick the feathers together and colors to paint them. He needs a total of 49 g of colors to paint them. If the feathers require 288 g of wax and right now he just needs 260 g, how many grams of wax does he already have?",
+    "reference_answer": 28.0
+  },
+  {
+    "idx": "svamp__chal-44",
+    "question": "3 birds and 4 storks were sitting on the fence. 2 more birds came to join them. How many more birds than storks are sitting on the fence?",
+    "reference_answer": 1.0
+  },
+  {
+    "idx": "svamp__chal-520",
+    "question": "Julia played tag with 14 kids on monday, 2 kids on tuesday and 8 kids on wednesday. How many more kids did she play with on monday than on wednesday?",
+    "reference_answer": 6.0
+  },
+  {
+    "idx": "svamp__chal-610",
+    "question": "A grocery store had 30 bottles of regular soda, 8 bottles of diet soda and 41 apples. How many bottles did they have total?",
+    "reference_answer": 38.0
+  },
+  {
+    "idx": "svamp__chal-609",
+    "question": "At the arcade Dave had won 19 tickets. If he used 12 to buy some toys and 7 more to buy some clothes, how many more tickets did Dave use to buy toys than he did to buy clothes?",
+    "reference_answer": 5.0
+  },
+  {
+    "idx": "svamp__chal-843",
+    "question": "The school is planning a field trip. The school has 24 classrooms. There are 120 students in the school with each classroom having the same number of students. There are 84 seats on each school bus. How many students are in each class?",
+    "reference_answer": 5.0
+  },
+  {
+    "idx": "svamp__chal-862",
+    "question": "Robin cut off 13 inches of his hair. If his hair was 14 inches long initially, how long is his hair now?",
+    "reference_answer": 1.0
+  },
+  {
+    "idx": "svamp__chal-263",
+    "question": "Randy has 90 blocks. He uses 89 blocks to build a house and 63 blocks to build a tower. How many more blocks did he use to build the house than he did to build the tower?",
+    "reference_answer": 26.0
+  },
+  {
+    "idx": "svamp__chal-83",
+    "question": "Tiffany was collecting cans for recycling. On monday she had 4 bags of cans. The next day she found some more bags worth of cans. If she had a total of 6 bags altogether, how many bags did she find on the next day?",
+    "reference_answer": 2.0
+  },
+  {
+    "idx": "svamp__chal-110",
+    "question": "A chef had 58 apples. After making some pies, he had used 35. How many apples remained?",
+    "reference_answer": 23.0
+  },
+  {
+    "idx": "svamp__chal-647",
+    "question": "After eating a hearty meal they went to see the Buckingham palace. There, Rachel learned that 92 visitors came to the Buckingham palace that day. If there were 419 visitors the previous day and 103 visitors the day before that, how many visited the Buckingham palace before that day?",
+    "reference_answer": 522.0
+  },
+  {
+    "idx": "svamp__chal-832",
+    "question": "During summer break 202958 kids from Lawrence county go to camp and the other 777622 kids stay home. How many more kids stayed home compared to those who went to the camp?",
+    "reference_answer": 574664.0
+  },
+  {
+    "idx": "svamp__chal-849",
+    "question": "After a typhoon, 2 trees in Haley's backyard died. If she had grown 11 trees initially, how many more trees survived the typhoon than those that died?",
+    "reference_answer": 7.0
+  },
+  {
+    "idx": "svamp__chal-436",
+    "question": "Melissa scored 12 points in each game. If she scored a total of 36 points, how many games did she play?",
+    "reference_answer": 3.0
+  },
+  {
+    "idx": "svamp__chal-265",
+    "question": "Every day Ryan spends 7 hours on learning english, 2 hours on learning chinese and 4 hours on learning spanish. How many more hours does he spend on learning english than he does on learning spanish?",
+    "reference_answer": 3.0
+  },
+  {
+    "idx": "svamp__chal-919",
+    "question": "The school is planning a field trip. The school has 66 classrooms. There are 102 students in the school and 8 seats on each school bus. If 22 students do n't want to go for the trip, how many buses are needed to take the trip?",
+    "reference_answer": 10.0
+  },
+  {
+    "idx": "svamp__chal-390",
+    "question": "Debby bought 200 water bottles and 256 soda bottles when they were on sale. If she drank 312 water bottles and 4 soda bottles a day, how many days would the soda bottles last?",
+    "reference_answer": 64.0
+  },
+  {
+    "idx": "svamp__chal-567",
+    "question": "Jerry had 2 action figures and 10 books on a shelf in his room. Later he added 4 more action figures to the shelf. How many more books than action figures were on his shelf?",
+    "reference_answer": 4.0
+  },
+  {
+    "idx": "svamp__chal-855",
+    "question": "Jack received 3 emails in the morning, 4 emails in the afternoon and 8 emails in the evening. How many emails did Jack receive in the morning and evening?",
+    "reference_answer": 11.0
+  },
+  {
+    "idx": "svamp__chal-495",
+    "question": "Zachary did 44 push-ups and 17 crunches in gym class today. David did 29 more push-ups but 13 less crunches than zachary. How many crunches did David do?",
+    "reference_answer": 4.0
+  },
+  {
+    "idx": "svamp__chal-976",
+    "question": "Winter is almost here and most animals are migrating to warmer countries. There are some bird families living near the mountain. 20 bird families flew away for winter while 14 bird families stayed behind. How many bird families were living near the mountain at the start?",
+    "reference_answer": 34.0
+  },
+  {
+    "idx": "svamp__chal-728",
+    "question": "There were 13 roses in the vase. Jessica cut some more roses from her flower garden which had a total of 12 roses. There are now 21 roses in the vase. How many roses are left in the garden?",
+    "reference_answer": 4.0
+  },
+  {
+    "idx": "svamp__chal-615",
+    "question": "Next on his checklist is wax to stick the feathers together. If he has 557 g of wax and right now he just needs 17 g, total how many grams of wax do the feathers require?",
+    "reference_answer": 574.0
+  },
+  {
+    "idx": "svamp__chal-427",
+    "question": "Matthew had 29 crackers and 30 cakes. If Matthew gave equal numbers of crackers and cakes to his 2 friends, how many cakes did each person eat?",
+    "reference_answer": 15.0
+  },
+  {
+    "idx": "svamp__chal-563",
+    "question": "In a school there are 635 girls and the rest are boys. If there are 510 more boys than girls, how many boys are there in that school?",
+    "reference_answer": 1145.0
+  },
+  {
+    "idx": "svamp__chal-7",
+    "question": "Jerry had some action figures on a shelf in his room. Later he added 7 more action figures to the shelf. If there are a total of 10 action figures on his shelf now, how many action figures did he have initially on the shelf?",
+    "reference_answer": 3.0
+  },
+  {
+    "idx": "svamp__chal-635",
+    "question": "Josh had 22 marbles in his collection. Jack gave him 20 marbles. How many marbles does Josh have now?",
+    "reference_answer": 42.0
+  },
+  {
+    "idx": "svamp__chal-545",
+    "question": "Danny collects bottle caps. He found 36 bottle caps at the park while he threw away 35 old ones. Now he has 22 bottle caps in his collection. How many more bottle caps did danny find at the park than those he threw away?",
+    "reference_answer": 1.0
+  },
+  {
+    "idx": "svamp__chal-94",
+    "question": "Paco had 17 cookies. He ate 14 cookies and gave 13 of them to his friend. How many more cookies did he eat than those he gave to his friend?",
+    "reference_answer": 1.0
+  },
+  {
+    "idx": "svamp__chal-431",
+    "question": "Mary is baking a cake. The recipe calls for 9 cups of flour and 5 cups of sugar. She already put in 3 cups of flour and 62 cups of sugar. How many more cups of flour does she need to add?",
+    "reference_answer": 6.0
+  },
+  {
+    "idx": "svamp__chal-737",
+    "question": "Paul got a box of 65 crayons for his birthday. During the school year he gave 213 crayons to his friends while he lost 16 crayons. How many crayons had been lost or given away?",
+    "reference_answer": 229.0
+  },
+  {
+    "idx": "svamp__chal-97",
+    "question": "Ed had 29 more marbles than Doug. Ed lost 17 of his marbles at the playground. How many more marbles did Ed have than Doug then?",
+    "reference_answer": 12.0
+  },
+  {
+    "idx": "svamp__chal-188",
+    "question": "Last week Fred had 114 dollars and Jason had 22 dollars. They washed cars over the weekend and now Fred has 21 dollars and Jason has 78 dollars. How much money did Jason make over the weekend?",
+    "reference_answer": 56.0
+  },
+  {
+    "idx": "svamp__chal-126",
+    "question": "Kelly has 22 nintendo games. How many does she need to buy so that she will have 140 games left?",
+    "reference_answer": 118.0
+  },
+  {
+    "idx": "svamp__chal-929",
+    "question": "They decided to hold the party in their backyard. They have 10 sets of tables and each set has 6 chairs. If there are 11 people sitting on chairs, how many chairs are left unoccupied?",
+    "reference_answer": 49.0
+  },
+  {
+    "idx": "svamp__chal-633",
+    "question": "Carol was sending out birthday invitations to 12 friends. She bought 3 packs each one having the same number of invitations. How many invitations are in each pack?",
+    "reference_answer": 4.0
+  },
+  {
+    "idx": "svamp__chal-275",
+    "question": "Brenda's mother made cookies for 10 guests but 9 guests did not come. If she prepared 18 cookies and each guest had the same number of cookies, how many did each of them have?",
+    "reference_answer": 18.0
+  },
+  {
+    "idx": "svamp__chal-215",
+    "question": "White t - shirts can be purchased in packages. If mom buys 66 white t - shirts where each package has 3 white t - shirts. How many packages will she have?",
+    "reference_answer": 22.0
+  },
+  {
+    "idx": "svamp__chal-806",
+    "question": "For Gwen's birthday she received 7 dollars. She spent some money and has 5 dollars left with her. How much money did she spend?",
+    "reference_answer": 2.0
+  },
+  {
+    "idx": "svamp__chal-753",
+    "question": "Nell collects cards. She had 239 baseball cards and 38 Ace cards. She gave some of her cards to Jeff and now has 376 Ace cards and 111 baseball cards left. How many more Ace cards than baseball cards does Nell have?",
+    "reference_answer": 265.0
+  },
+  {
+    "idx": "svamp__chal-455",
+    "question": "Every day Ryan spends 6 hours on learning english and 7 hours on learning chinese. How many more hours does he spend on learning chinese than he does on learning english?",
+    "reference_answer": 1.0
+  },
+  {
+    "idx": "svamp__chal-73",
+    "question": "Jack received 3 emails and 64 letters in the morning. He then received 5 emails and 54 letters in the afternoon. How many emails did jack receive in the day?",
+    "reference_answer": 8.0
+  },
+  {
+    "idx": "svamp__chal-722",
+    "question": "Lawrence county has 898051 kids. During summer break 629424 kids go to camp and the rest stay home. How many kids stay home?",
+    "reference_answer": 268627.0
+  },
+  {
+    "idx": "svamp__chal-518",
+    "question": "Jessie weighed 114 kilograms. After she started to go jogging everyday she lost 50 kilograms in the first week and 60 kilograms in the second week. How much does she weigh now?",
+    "reference_answer": 4.0
+  },
+  {
+    "idx": "svamp__chal-873",
+    "question": "Ed had 30 more marbles than Doug. Ed lost 21 of his marbles at the playground. If Ed had 91 marbles, how many more marbles did Ed have than Doug then?",
+    "reference_answer": 9.0
+  },
+  {
+    "idx": "svamp__chal-290",
+    "question": "After eating a hearty meal they went to see the Buckingham palace. There were 71 paintings in the Buckingham palace. There, Rachel learned that 557 visitors came to the Buckingham palace that day. If there were 188 visitors the previous day, how many visited the Buckingham palace within 57 days?",
+    "reference_answer": 745.0
+  },
+  {
+    "idx": "svamp__chal-515",
+    "question": "Tiffany was collecting cans for recycling. On monday she had 8 bags of cans. She found 10 bags of cans on the next day and 4 bags of cans the day after that. How many bags did she find after monday?",
+    "reference_answer": 14.0
+  },
+  {
+    "idx": "svamp__chal-201",
+    "question": "A grocery store had 4 bottles of diet soda. If they had 79 more bottles of regular soda than diet soda, how many bottles of regular soda did they have?",
+    "reference_answer": 83.0
+  },
+  {
+    "idx": "svamp__chal-206",
+    "question": "Bryan took a look at his books and magazines. If he has 9 books and 46 magazines in each of his 10 bookshelves, how many magazines does he have in total?",
+    "reference_answer": 460.0
+  },
+  {
+    "idx": "svamp__chal-319",
+    "question": "Jerry had 3 books and 4 action figures on a shelf in his room. Later he added 2 more action figures to the shelf. How many more action figures than books were on his shelf?",
+    "reference_answer": 3.0
+  },
+  {
+    "idx": "svamp__chal-47",
+    "question": "Jack received 4 emails in the morning, 5 emails in the afternoon and 8 emails in the evening. How many emails did Jack receive in the afternoon and evening?",
+    "reference_answer": 13.0
+  },
+  {
+    "idx": "svamp__chal-935",
+    "question": "Bryan took a look at his books and magazines. If he has 27 books and 80 magazines in each of his 23 bookshelves, how many books does he have in total?",
+    "reference_answer": 621.0
+  },
+  {
+    "idx": "svamp__chal-530",
+    "question": "There are 65 baskets of peaches. Each basket has 7 red peaches and 3 green peaches. How many peaches are in each basket?",
+    "reference_answer": 10.0
+  },
+  {
+    "idx": "svamp__chal-772",
+    "question": "He then went to see the oranges being harvested. He found out that they harvest 82 sacks of ripe oranges and 61 sacks of unripe oranges per day. How many sacks of ripe oranges will they have after 25 days of harvest?",
+    "reference_answer": 2050.0
+  },
+  {
+    "idx": "svamp__chal-846",
+    "question": "Allan brought 2 balloons and Jake brought 6 balloons to the park. Allan then bought 3 more balloons at the park. How many more balloons did Jake have than Allan in the park?",
+    "reference_answer": 1.0
+  },
+  {
+    "idx": "svamp__chal-616",
+    "question": "Jerry had 7 books and 3 action figures on a shelf in his room. Later he added 2 more action figures to the shelf. How many more books than action figures were on his shelf?",
+    "reference_answer": 2.0
+  },
+  {
+    "idx": "svamp__chal-205",
+    "question": "Allan brought 2 balloons to the park and then bought 3 more balloons there. If Jake brought 6 balloons to the park, how many more balloons did Jake have than Allan in the park?",
+    "reference_answer": 1.0
+  },
+  {
+    "idx": "svamp__chal-867",
+    "question": "Next on his checklist is wax to stick the feathers together. If the feathers require 166 g of wax and right now he has 20 g, how many more grams of wax does he need?",
+    "reference_answer": 146.0
+  },
+  {
+    "idx": "svamp__chal-801",
+    "question": "A waiter had 3 customers. After some left he still had 4 customers. How many more customers stayed behind than those that left?",
+    "reference_answer": 5.0
+  },
+  {
+    "idx": "svamp__chal-529",
+    "question": "Jack received 3 emails in the afternoon, 6 emails in the morning and some more in the evening. If he received a total of 10 emails in the day, how many emails did jack receive in the evening?",
+    "reference_answer": 1.0
+  },
+  {
+    "idx": "svamp__chal-337",
+    "question": "In a school there are 34 girls and 841 boys. How many more boys than girls does the school have?",
+    "reference_answer": 807.0
+  },
+  {
+    "idx": "svamp__chal-599",
+    "question": "Ed had 10 more marbles than Doug. Doug lost 11 of his marbles at the playground. If Ed had 45 marbles, how many more marbles did Ed have than Doug then?",
+    "reference_answer": 21.0
+  },
+  {
+    "idx": "svamp__chal-543",
+    "question": "Zachary did 53 push-ups and 14 crunches in gym class today. David did 17 more push-ups but 10 less crunches than zachary. How many push-ups and crunches did Zachary do?",
+    "reference_answer": 67.0
+  },
+  {
+    "idx": "svamp__chal-717",
+    "question": "Every day Ryan spends 3 hours on learning english and some more hours on learning chinese. If he spends a total of 4 hours on learning english and chinese everyday, how many hours does he spend on learning chinese?",
+    "reference_answer": 1.0
+  },
+  {
+    "idx": "svamp__chal-444",
+    "question": "Jake has 7 fewer peaches than Steven and 8 more peaches than Jill. Steven has 17 peaches. How many peaches does Jill have?",
+    "reference_answer": 2.0
+  },
+  {
+    "idx": "svamp__chal-877",
+    "question": "Rebecca wants to split a collection of marbles into groups of 4. Rebecca has 10 eggs and 20 marbles. How many groups will be created?",
+    "reference_answer": 5.0
+  },
+  {
+    "idx": "svamp__chal-938",
+    "question": "Dave had 10 apps on his phone. He added 11 new apps. After deleting some he had 4 left. How many apps did he delete?",
+    "reference_answer": 17.0
+  },
+  {
+    "idx": "svamp__chal-906",
+    "question": "Jesse's room is 2 feet long and 12 feet wide. If each tile is of size 4 square feet, how many tiles does she need to cover the whole floor?",
+    "reference_answer": 6.0
+  },
+  {
+    "idx": "svamp__chal-847",
+    "question": "He then went to see the oranges being harvested. He found out that they harvest 28 sacks of ripe oranges and 52 sacks of unripe oranges per day. How many sacks of oranges will they have after 26 days of harvest?",
+    "reference_answer": 2080.0
+  },
+  {
+    "idx": "svamp__chal-809",
+    "question": "He then went to see the oranges being harvested. He found out that they harvested 56 sacks of oranges. How many sacks did they harvest per day if they harvested for a total of 14 days?",
+    "reference_answer": 4.0
+  },
+  {
+    "idx": "svamp__chal-480",
+    "question": "The grasshopper and the frog had a jumping contest. The grasshopper jumped 35 inches. The grasshopper jumped 4 inches farther than the frog. How much did they jump altogether?",
+    "reference_answer": 66.0
+  },
+  {
+    "idx": "svamp__chal-26",
+    "question": "Danny collects bottle caps and wrappers. He found 65 wrappers and 5 bottle caps at the park. Now he has 31 bottle caps and 9 wrappers in his collection. How many more wrappers than bottle caps did danny find at the park?",
+    "reference_answer": 60.0
+  },
+  {
+    "idx": "svamp__chal-561",
+    "question": "Every day Ryan spends 6 hours on learning english 7 hours on learning chinese and 3 hours on learning spanish. How many hours does he spend on learning english, chinese and spanish in all?",
+    "reference_answer": 16.0
+  },
+  {
+    "idx": "svamp__chal-362",
+    "question": "16 people can ride the Ferris wheel in paradise park at the same time. If the Ferris wheel has 4 seats, how many people can each seat hold?",
+    "reference_answer": 4.0
+  },
+  {
+    "idx": "svamp__chal-191",
+    "question": "Baker made 43 cakes and 114 pastries. If he sold 154 pastries and 78 cakes, how many more pastries than cakes did baker sell?",
+    "reference_answer": 76.0
+  },
+  {
+    "idx": "svamp__chal-67",
+    "question": "An industrial machine made 9 shirts yesterday and 8 shirts today. It can make 2 shirts a minute. How many minutes did the machine work today?",
+    "reference_answer": 4.0
+  },
+  {
+    "idx": "svamp__chal-89",
+    "question": "Paco had 12 cookies. He ate 16 cookies and gave 21 of them to his friend. How many more cookies did he give to his friend than those he ate?",
+    "reference_answer": 5.0
+  },
+  {
+    "idx": "svamp__chal-2",
+    "question": "Dan had $ 3 left with him after he bought a candy bar. If he had $ 4 at the start, how much did the candy bar cost?",
+    "reference_answer": 1.0
+  },
+  {
+    "idx": "svamp__chal-726",
+    "question": "Nell collects baseball cards. She had 242 cards. She gave 136 of her cards to Jeff. How many cards does Nell have left?",
+    "reference_answer": 106.0
+  }
+]

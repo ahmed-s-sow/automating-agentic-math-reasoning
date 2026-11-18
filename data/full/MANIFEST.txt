@@ -1,0 +1,48 @@
+{
+ "source": {
+  "gsm8k": "Qwen2.5-Math evaluation/data/gsm8k/test.jsonl",
+  "math": "Qwen2.5-Math evaluation/data/math/test.jsonl",
+  "svamp": "Qwen2.5-Math evaluation/data/svamp/test.jsonl",
+  "asdiv": "Qwen2.5-Math evaluation/data/asdiv/test.jsonl (parenthèses retirées comme dans LEMMA)",
+  "mawps": "RefAug data/MathInstruct/mawps/mawps.json, doublons d'énoncé retirés (premier gardé)",
+  "mathematics": "RefAug data/MathInstruct/deepmind/deepmind.json",
+  "college_math": "Qwen2.5-Math evaluation/data/college_math/test.jsonl"
+ },
+ "files": {
+  "gsm8k": {
+   "n": 1319,
+   "in_sample700": 100,
+   "sha256": "47439178123ac0b5bc185e56f4f33938293790778622313c6be6614d6984bf9f"
+  },
+  "math": {
+   "n": 5000,
+   "in_sample700": 100,
+   "sha256": "422dec18c10552283b2cc8cec2af166854b0547a53db3d74a47c016849ae6245"
+  },
+  "svamp": {
+   "n": 1000,
+   "in_sample700": 100,
+   "sha256": "cd74de42c7cbc918f61086b9d486a48020dd8a4b9440ffc81228c7e5a08a88de"
+  },
+  "asdiv": {
+   "n": 2215,
+   "in_sample700": 96,
+   "sha256": "551c14c51cadeb9fd5e593f841f7cb71a61b8e26312850998dbe6390cfc7f59c"
+  },
+  "mawps": {
+   "n": 2133,
+   "in_sample700": 95,
+   "sha256": "15e417c7ccb71a4fa72ef8d93b8dc287e65c80b4930c24fe127f67b158f30000"
+  },
+  "mathematics": {
+   "n": 1000,
+   "in_sample700": 100,
+   "sha256": "f28d360c0df07a238f17252a5dc2df9c2b97718b2cdba36258e0402b15d0397b"
+  },
+  "college_math": {
+   "n": 2818,
+   "in_sample700": 100,
+   "sha256": "dc4cb57ef0d023227151924c1054c861679f641140136dae36289fea0e705ae6"
+  }
+ }
+}
