@@ -63,6 +63,7 @@ LEMMA values are from Table 2 of Pan et al. (2025), DeepSeekMath-7B rows.
 | `data/` | Test sets (`full/`) and the 700-problem sample (`sample700/`); see `DATA_LICENSES.md` |
 | `provenance/` | The frozen Kaggle notebook and its cells, from which `src/meta_system.py` is built |
 | `tests/test_offline.py` | Test without GPU |
+| `results/` | Raw outputs of the HPCC runs; see `results/README.md` |
 
 ## Installation
 
