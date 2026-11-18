@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite this work."
+title: "Automating Agentic AI for Mathematical Reasoning"
+type: software
+authors:
+  - family-names: "Sow"
+    given-names: "Ahmed Souleymane"
+    affiliation: "African Institute for Mathematical Sciences (AIMS)"
+  - family-names: "Djagba"
+    given-names: "Prudence "
+    affiliation: "Michigan State University (MSU), USA"
+license: MIT
+date-released: "2026-11-18"
+keywords:
+  - mathematical reasoning
+  - multi-agent systems
+  - meta-prompting
+  - large language models
+  - process reward model
+preferred-citation:
+  type: thesis
+  thesis-type: "Master's thesis"
+  title: "Automating Agentic AI for Mathematical Reasoning"
+  authors:
+    - family-names: "Sow"
+      given-names: "Ahmed Souleymane"
+  institution:
+    name: "African Institute for Mathematical Sciences (AIMS)"
+  year: 2026
+  notes: "Supervised by Prudence Djagba"

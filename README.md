@@ -130,7 +130,8 @@ saved in every result file. File hashes are listed in `CHECKSUMS.md`.
   author = {Sow, Ahmed Souleymane},
   title  = {Automating Agentic AI for Mathematical Reasoning},
   school = {African Institute for Mathematical Sciences},
-  year   = {2026}
+  year   = {2026},
+  note   = {Supervised by Prudence Djagba}
 }
 ```
 
