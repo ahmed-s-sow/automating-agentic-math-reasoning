@@ -32,7 +32,7 @@ Complete test sets of the seven datasets used by LEMMA (15,485 problems), one ru
 | Dataset | n | Accuracy (%) | 95% CI | LEMMA + MetaMath |
 |---|---:|---:|---|---:|
 | GSM8K | 1,319 | 93.3 | [91.8, 94.5] | 83.0 |
-| MATH | 5,000 | 69.5 | [68.2, 70.7] | 51.7 |
+| MATH | 5,000 | 69.5 | [68.2, 70.8] | 50.6 |
 | SVAMP | 1,000 | 95.1 | [93.6, 96.3] | 82.1 |
 | ASDiv | 2,215 | 93.5 | [92.4, 94.5] | 90.4 |
 | MAWPS | 2,133 | 96.1 | [95.2, 96.8] | 91.9 |
@@ -57,6 +57,7 @@ LEMMA values are from Table 2 of Pan et al. (2025), DeepSeekMath-7B rows.
 | `config/meta_full.json` | All settings (models, prompts, thresholds) |
 | `scripts/run_meta.py` | Runs the system; never reads the reference answer; resumes after an interruption |
 | `scripts/evaluate.py` | Grading, Wilson intervals, comparison with LEMMA |
+| `scripts/subject_accuracy.py` | Accuracy by subject on MATH and College-Math (no GPU needed) |
 | `scripts/download_models.py` | Downloads the three models |
 | `slurm/run_meta.sbatch` | Slurm job array used on the HPCC |
 | `cluster/setup_env_msu.sh` | Copy of the environment script used on the HPCC |
