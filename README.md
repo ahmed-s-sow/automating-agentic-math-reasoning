@@ -32,7 +32,7 @@ Complete test sets of the seven datasets used by LEMMA (15,485 problems), one ru
 | Dataset | n | Accuracy (%) | 95% CI | LEMMA + MetaMath |
 |---|---:|---:|---|---:|
 | GSM8K | 1,319 | 93.3 | [91.8, 94.5] | 83.0 |
-| MATH | 5,000 | 69.5 | [68.2, 70.8] | 50.6 |
+| MATH | 5,000 | 69.5 | [68.2, 70.8] | 51.7 |
 | SVAMP | 1,000 | 95.1 | [93.6, 96.3] | 82.1 |
 | ASDiv | 2,215 | 93.5 | [92.4, 94.5] | 90.4 |
 | MAWPS | 2,133 | 96.1 | [95.2, 96.8] | 91.9 |
@@ -43,7 +43,8 @@ Complete test sets of the seven datasets used by LEMMA (15,485 problems), one ru
 - Overall accuracy: 76.2% (11,799 / 15,485). The Solver alone (T0) averages 67.1% over the seven datasets.
 - M1 stops 41% of the problems after 2 candidates, with 97.1% correct answers; mean cost 8.2 candidates per problem.
 - M3 is triggered on 5,815 problems: 225 answers fixed, 95 broken (net +130, exact McNemar p = 3e-13).
-- The 700-problem sample was run on two platforms: 578/700 on Kaggle (2× T4) and 581/700 on the HPCC (McNemar p = 0.72).
+- Threshold sensitivity (theta = 0.3, rho_min = 0.6), recomputed on the complete test sets: see `results/threshold_sensitivity.md`.
+- Accuracy by subject on MATH and College-Math: see `results/subject_accuracy.md`.
 
 LEMMA values are from Table 2 of Pan et al. (2025), DeepSeekMath-7B rows.
 
@@ -58,10 +59,11 @@ LEMMA values are from Table 2 of Pan et al. (2025), DeepSeekMath-7B rows.
 | `scripts/run_meta.py` | Runs the system; never reads the reference answer; resumes after an interruption |
 | `scripts/evaluate.py` | Grading, Wilson intervals, comparison with LEMMA |
 | `scripts/subject_accuracy.py` | Accuracy by subject on MATH and College-Math (no GPU needed) |
+| `scripts/threshold_sensitivity.py` | Sensitivity to the thresholds, from the saved results (no GPU needed) |
 | `scripts/download_models.py` | Downloads the three models |
 | `slurm/run_meta.sbatch` | Slurm job array used on the HPCC |
 | `cluster/setup_env_msu.sh` | Copy of the environment script used on the HPCC |
-| `data/` | Test sets (`full/`) and the 700-problem sample (`sample700/`); see `DATA_LICENSES.md` |
+| `data/` | Test sets (`full/`) and an earlier 700-problem development sample (`sample700/`, not used in the thesis); see `DATA_LICENSES.md` |
 | `provenance/` | The frozen Kaggle notebook and its cells, from which `src/meta_system.py` is built |
 | `tests/test_offline.py` | Test without GPU |
 | `results/` | Raw outputs of the HPCC runs; see `results/README.md` |
@@ -93,10 +95,6 @@ environment script `setup_env.sh` (see `cluster/setup_env_msu.sh`). Adapt these 
 to your cluster.
 
 ```bash
-# 700-problem sample, 4 parts
-sbatch --array=0-3 slurm/run_meta.sbatch data/sample700 runs/sample700
-python scripts/evaluate.py --data data/sample700 --runs runs/sample700
-
 # Complete test sets, 52 parts (each part takes less than 4 hours on an H200)
 sbatch --array=0-51 slurm/run_meta.sbatch data/full runs/full
 python scripts/evaluate.py --data data/full --runs runs/full
@@ -112,9 +110,6 @@ position of each problem, so a relaunched part gives the same samples.
 
 ## Run history
 
-- Sample: the first jobs failed with a library conflict (`regex._regex`), fixed by
-  `unset PYTHONPATH` in the environment. Part 2 was relaunched after making the Python
-  sandbox safe in a multi-thread process.
 - Complete test sets: parts 5 and 8 were relaunched after adding `src/guard.py`, which
   stops sympy comparisons that never end. This safeguard was triggered on 15 problems;
   an audit showed that it did not change any result.
