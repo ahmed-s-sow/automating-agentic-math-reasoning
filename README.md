@@ -42,7 +42,7 @@ Complete test sets of the seven datasets used by LEMMA (15,485 problems), one ru
 
 - Overall accuracy: 76.2% (11,799 / 15,485). The Solver alone (T0) averages 67.1% over the seven datasets.
 - M1 stops 41% of the problems after 2 candidates, with 97.1% correct answers; mean cost 8.2 candidates per problem.
-- M3 is triggered on 5,815 problems: 225 answers fixed, 95 broken (net +130, exact McNemar p = 3e-13).
+- M3 is triggered on 5,815 problems: 224 answers fixed, 95 broken (net +129, exact McNemar p = 4e-13); see `results/m3_effect.md`.
 - Threshold sensitivity (theta = 0.3, rho_min = 0.6), recomputed on the complete test sets: see `results/threshold_sensitivity.md`.
 - Accuracy by subject on MATH and College-Math: see `results/subject_accuracy.md`.
 
@@ -60,6 +60,7 @@ LEMMA values are from Table 2 of Pan et al. (2025), DeepSeekMath-7B rows.
 | `scripts/evaluate.py` | Grading, Wilson intervals, comparison with LEMMA |
 | `scripts/subject_accuracy.py` | Accuracy by subject on MATH and College-Math (no GPU needed) |
 | `scripts/threshold_sensitivity.py` | Sensitivity to the thresholds, from the saved results (no GPU needed) |
+| `scripts/m3_effect.py` | Effect of arbitration (M3), from the saved results (no GPU needed) |
 | `scripts/download_models.py` | Downloads the three models |
 | `slurm/run_meta.sbatch` | Slurm job array used on the HPCC |
 | `cluster/setup_env_msu.sh` | Copy of the environment script used on the HPCC |
